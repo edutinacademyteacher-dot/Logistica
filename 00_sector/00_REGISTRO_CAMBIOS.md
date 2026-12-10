@@ -219,6 +219,7 @@ Cuatro de ellas cambian de fase en la tabla de `02` (TRA-04, TCT-03, TIC-03 y AD
 | RC-P1 | Etapa 0 de LOG-TRC-05 (matriz de riesgos de seguridad del corredor) | Si la matriz de riesgos necesita la empresa de seguridad o el acompañamiento de seguridad de los viajes de Altiplano Sur, entran a la Biblia por este registro de cambios, tomando lo que dice el material de LOG-TRC-01 (`lote_6_tipos_transporte_y_despacho.md`, solicitud de acompañamiento de seguridad). Hoy son material del curso LOG-TRC-01 y no están en la Biblia | Integradora del sector, 2026-11-09 (LOG-TRC-01, P-E5-17 y P-E5-18) | Cerrado por la entrada de LOG-TRC-05 (sección 9.3) |
 | RC-P2 | LOG-CED-01, LOG-CED-04, LOG-TRA-01 y LOG-UMI-03 | Sus fichas usan «la matriz de requisitos de TRC-03» (LOG-CED-04: «construido como skill sobre la matriz de requisitos de TRC-03»). TRC-03 entrega cuatro matrices, una por cliente y cada una en el espacio de su cliente, y una skill de método sin datos de clientes (Biblia 4.2). Las copias de `repositorio-caso/fase-0/` llevan las marcas «Propuesta» y «POR DEFINIR» del laboratorio: se leen como dice «Cómo leer las matrices de requisitos aprobadas en la fase 0» (Biblia 4.2) y no se dan al estudiante sin esa nota | Integradora del sector, 2026-11-24 (LOG-TRC-03, revisión independiente de la entrada de cierre, H9) | Abierto |
 | RC-P3 | LOG-TCT-01, LOG-CED-04, LOG-CAR-02 y LOG-COM-03 | Van después de TRC-05 o dependen de su entregable (Biblia 6.2). La copia de la matriz de riesgos de seguridad del corredor en `repositorio-caso/fase-0/` lleva las marcas «[Propuesta]» y «[POR DEFINIR]» del laboratorio, preguntas abiertas y controles en «Brecha»: se lee como dice «Cómo leer la matriz de riesgos de seguridad aprobada en la fase 0» (Biblia 4.2) y no se da al estudiante sin esa nota | Integradora del sector, 2026-12-10 (LOG-TRC-05, revisión independiente de la entrada de cierre, H15) | Abierto |
+| RC-P4 | La próxima entrada al registro de cambios | Corregir las 12 h de LOG-TRC-05 en `03_rutas_por_rol.md` y en el inventario (15 h 14 min). Son las horas de las nueve rutas que incluyen LOG-TRC-05: las 4, 5, 6, 8, 10, 12, 14, 15 y 26 de la sección 3 del inventario. Queda fuera de la 9.19 («Lo que no entra»: «el recálculo de las horas de las rutas que incluyen LOG-TRC-05») | Integradora del sector, 2026-12-10 (LOG-TRC-05, ficha de producción, P-E2-263) | Abierto |
 
 ## 9. Entradas aceptadas
 
@@ -680,3 +681,55 @@ Lo que no entra (sección 4 de la entrada): las matrices de C1.1B a C3.1B, los r
 La Biblia y la sección 5 de este registro no cambian.
 
 Lo que no entra (sección 3 de la entrada): la tabla de cambios de la ficha comercial, que queda solo en `fichas/LOG-TRC-05.md`, por lo que esa sección de `04_fichas_cursos.md` no es idéntica a su ficha; las otras 12 secciones de `04_fichas_cursos.md` que no son iguales a su ficha (12 de las 13 fichas que cambiaron en A1; LOG-TRC-03 se igualó en la 9.4); la convención de la línea 13 del inventario; LOG-TRC-01 y LOG-TRC-03, que tampoco cumplen el párrafo «Comprobaciones de estructura» desde la 9.2 y la 9.14; las 283 líneas de `01_principios`, que la cabecera del inventario da como 282; el recálculo de las horas de las rutas que incluyen LOG-TRC-05; el público («Capa») de la sección 1 del inventario; las menciones de LOG-TRC-05 en las fichas de otros cursos.
+
+### 9.20 Entrada de LOG-TRC-04 (antes de la etapa 2) · Geografía ficticia del caso
+
+| Campo | Valor |
+| --- | --- |
+| Estado | Aceptada y aplicada el 2026-12-10 |
+| Fecha de aceptación | 2026-12-10 |
+| La acepta | Carolina Barraza, integradora del sector |
+| Curso que la propone | LOG-TRC-04 |
+| Entrada | `LOG-TRC-04/diseno-instruccional/REGISTRO-CAMBIOS_entrada_LOG-TRC-04_PEND-11_borrador.md` (propuesta el 2026-12-10, antes de la etapa 2; versión 5, corregida con las dos revisiones independientes) |
+| Revisiones independientes | Dos, en AUDITOR · Logística, cada una en una conversación nueva con esfuerzo alto, el 2026-12-10: la primera, «aceptar con correcciones», sin altos, con 12 medios y 8 bajos; la segunda, acotada a comprobar las correcciones de la primera, «confirmado», con 8 observaciones bajas (`LOG-TRC-04/diseno-instruccional/AUD-RC_PEND-11_respuesta.md` y `…_respuesta-2.md`). Las correcciones de la segunda las revisó la integradora, sin tercera revisión |
+| Cierra | PEND-11: los nombres ficticios del puerto, la zona franca, la ciudad del CEDI 1 y del CEDI 2, sus barrios y los tramos entre ellos, y el formato de las coordenadas sintéticas (Biblia 7.4). El tercer CEDI queda fuera (PEND-12) |
+| Decisiones de la integradora | Decisiones de la ficha de producción de LOG-TRC-04: P-E0-10 (lo que el curso fije y la Biblia no tenga entra por el registro de cambios) · TRC04-DD-10 · P-P4-8 a P-P4-14 (G1 a G7 y las coordenadas) · P-P4-25 (el tercer CEDI) · P-P4-26 (el número) · P-P4-27 (su comprobación en git) · P-P5-7 (comprobación en la DIVIPOLA) · P-P5-9 (correcciones de la revisión) |
+| Archivos que cambian | `10_biblia_caso_Logística.md` · `00_REGISTRO_CAMBIOS.md` |
+
+| Archivo y sección | Qué cambia |
+| --- | --- |
+| Biblia, cabecera | La fila «Cambios integrados» suma esta entrada |
+| Biblia, «Forma de citar» | Suma «LOG-TRC-04: P-Pp-n» y «TRC04-DD-nn», decisiones de la ficha de producción de LOG-TRC-04 |
+| Biblia, 7, párrafo «La geografía es ficticia» | Remite a la 7.4; un lugar nuevo lo propone el curso que lo necesita, por el registro de cambios |
+| Biblia, 7.1, fila «Coordenadas y ubicación» | El formato de la 7.4 y su ejemplo, en lugar de «Pendiente del formato que fije A4» |
+| Biblia, 7.4 (nueva) | La geografía del caso: Puerto Almareda, la Zona Franca de Almareda, Valdoria (CEDI 1 y CEDI 2), seis barrios de Valdoria, cinco tramos y la cuadrícula de coordenadas sintéticas, con la comprobación en la DIVIPOLA y su corte. Fuente de la comprobación: DANE, «DIVIPOLA - Códigos cabeceras - Centros poblados» (www.datos.gov.co, conjunto xaxy-8nri, corte al 30 de diciembre de 2024); copia en `LOG-TRC-04/diseno-instruccional/fuentes-PEND-11/DIVIPOLA_centros-poblados_datos-gov-co_xaxy-8nri_corte-2024-12-30.csv`, SHA-256 3c738940ffab3fe90374909c4e63d0f0a5e40e3bc8f770b37a435c8a9c44ce14, que no entra al sector |
+| Biblia, 9, fila PEND-11 | Cerrado por esta entrada; «Quién decide» pasa a «—», como en los demás pendientes cerrados |
+| Todos los archivos que cambian | Se escriben con fin de línea LF, como están hoy |
+
+Lo que no entra (sección 6 de la entrada): el tercer CEDI, su ciudad y sus barrios (PEND-12); las distancias por carretera y los tiempos de viaje; la mina o planta de Altiplano Sur, las plantas de Alimentos Cordillera y de Vitalia y los países de destino; el tramo de exportación y desde qué CEDI se exporta; dónde está la aduana; las dos regiones de cobro contra entrega; los nombres de calles y los números de las direcciones; las coordenadas de cada punto, la orientación de los ejes y los valores negativos; los códigos de tramo; la comprobación de prefijos (PEND-9); RC-P4.
+
+### 9.21 Entrada de LOG-TRC-04 (antes de la etapa 2) · Prefijo TA-999- y dígito de control del contenedor (PEND-9, en parte)
+
+| Campo | Valor |
+| --- | --- |
+| Estado | Aceptada y aplicada el 2026-12-10 |
+| Fecha de aceptación | 2026-12-10 |
+| La acepta | Carolina Barraza, integradora del sector |
+| Curso que la propone | LOG-TRC-04 |
+| Entrada | `LOG-TRC-04/diseno-instruccional/REGISTRO-CAMBIOS_entrada_LOG-TRC-04_PEND-9_borrador.md` (propuesta el 2026-12-10, antes de la etapa 2; versión 3, corregida con la revisión independiente) |
+| Material que describe | Ninguno. La fuente de la comprobación es el Ministerio de Transporte, «Guía de Manifiesto (RNDC)», versión 07, 02 de septiembre de 2026; su copia queda en `LOG-TRC-04/diseno-instruccional/fuentes-PEND-9/` (SHA-256 8c48a120c74eb88cbd52bcaeb0f9dec6818ab2fb34e120925f84627ab083d6a8) y no entra al sector |
+| Revisiones independientes | Una, en AUDITOR · Logística, en una conversación nueva con esfuerzo alto, el 2026-12-10: «aceptar con correcciones», sin altos, con 5 medios y 8 bajos. Las correcciones de la primera las revisó la integradora, sin segunda revisión |
+| Cierra | Ningún pendiente: PEND-9 sigue abierto para ZZ, SL999, TAL999 y la comprobación de ZZZU como código de propietario |
+| Decisiones de la integradora | Decisiones de la ficha de producción de LOG-TRC-04: P-E0-10 · P-P5-1 a P-P5-6 (alcance, lo que queda abierto, dígito de control, sin consultas al RUNT, TA-999- y el número) · P-P5-8 (guardar la guía) · P-P5-9 (correcciones de la revisión) · P-P5-10 (la integradora revisa las correcciones, sin segunda revisión) |
+| Archivos que cambian | `10_biblia_caso_Logística.md` · `00_REGISTRO_CAMBIOS.md` |
+
+| Archivo y sección | Qué cambia |
+| --- | --- |
+| Biblia, cabecera | La fila «Cambios integrados» suma esta entrada |
+| Biblia, 7.1, párrafo de entrada | Para TA-999- no hay registro oficial donde comprobarlo; el dígito de control del contenedor de ejemplo está verificado; los demás prefijos siguen en PEND-9 |
+| Biblia, 7.1, fila «Remesa, manifiesto, guía y número de pedido» | «Fuente»: sin registro oficial; los numera cada empresa, con la guía del RNDC y el riesgo que queda |
+| Biblia, 7.1, fila «Contenedor» | «Fuente»: dígito de control verificado con la norma ISO 6346 (suma 2042, dígito 7) |
+| Biblia, 9, fila PEND-9 | Sigue abierto, con lo que queda y lo comprobado |
+| Todos los archivos que cambian | Se escriben con fin de línea LF, como están hoy |
+
+Lo que no entra (sección 6 de la entrada): ZZ, SL999, TAL999 y la comprobación de ZZZU como código de propietario (PEND-9, abierto); el prefijo del AWB (PEND-8); los rangos de la regla común, la identificación tributaria y la licencia de conducción con 999; prefijos nuevos; RC-P4. No se consultaron placas en el RUNT, registros de contenedores, sellos ni transportistas, ni el proceso de expedición de remesas del RNDC.

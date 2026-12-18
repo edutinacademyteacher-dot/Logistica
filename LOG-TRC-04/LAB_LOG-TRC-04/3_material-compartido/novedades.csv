@@ -1,0 +1,550 @@
+Material de práctica. La empresa, las personas y los datos son ficticios.
+Datos recreados para el curso: una muestra de los pedidos del año anterior al programa, no el volumen real de la operación. Trae nueve meses; marzo, junio y septiembre van aparte. Fechas en día/mes, sin año: las de diciembre de un pedido de enero son del año anterior.
+pedido;eslabon;fecha_hora;reporta;codigo;texto
+TA-999-001554;CEDI;25/01 04:24;operario de bodega;OP-5734;Faltante en el picking: salieron 7 cajas menos.
+TA-999-001560;última milla;26/01 07:52;auxiliar de entregas;AX-4825;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-001586;última milla;14/01 08:01;auxiliar de entregas;AX-2022;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-001589;CEDI;31/01 03:40;operario de bodega;OP-2387;"Faltó producto en el picking; se reprograma al 01/02."
+TA-999-001617;transporte;02/01 11:18;conductor;CD-1896;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-001650;CEDI;31/01 11:34;operario de bodega;OP-4019;El alistamiento terminó tarde.
+TA-999-001655;transporte;13/01 14:39;conductor;CD-4914;"El vehículo no estaba cubierto y no se pudo cargar a la hora; salió tarde."
+TA-999-001658;CEDI;13/01 07:50;agente de servicio al cliente;;Se reprograma para el 18/01.
+TA-999-001666;última milla;07/01 09:15;auxiliar de entregas;AX-1196;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-001675;transporte;09/01 12:02;jefe de tráfico;;"No hubo vehículo disponible; se pasa al 12/01."
+TA-999-001676;aduana;09/01 17:08;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 22/01.
+TA-999-001683;CEDI;18/01 15:22;operario de bodega;OP-7361;"Faltó producto en el picking; se reprograma al 22/01."
+TA-999-001686;aduana;18/01 15:55;agente de servicio al cliente;;Se reprograma para el 29/01.
+TA-999-001689;última milla;07/01 08:41;auxiliar de entregas;AX-0378;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-001690;CEDI;09/01 13:51;jefe de tráfico;;Reprogramado.
+TA-999-001692;CEDI;21/01 10:12;operario de bodega;OP-6771;Se terminó de alistar después de la hora de cargue.
+TA-999-001716;última milla;24/01 09:02;auxiliar de entregas;AX-4882;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-001721;última milla;14/01 06:31;auxiliar de entregas;AX-2022;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-001736;última milla;30/01 06:14;auxiliar de entregas;AX-1578;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-001763;CEDI;11/01 14:58;operario de bodega;OP-6299;"Faltó producto en el picking; se reprograma al 13/01."
+TA-999-001769;transporte;14/01 08:39;conductor;CD-6310;"Varado por falla mecánica; llegó tarde."
+TA-999-001786;CEDI;20/01 04:53;operario de bodega;OP-6337;"Faltó producto en el picking; se reprograma al 23/01."
+TA-999-001791;CEDI;03/01 06:04;operario de bodega;OP-0154;"Un lote quedó en el muelle, fuera de la cámara fría, mientras se completaba el despacho; volvió a la cámara y el área de calidad del cliente decide sobre 7 cajas."
+TA-999-001796;CEDI;11/01 13:13;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 16/01."
+TA-999-001806;aduana;01/01 11:05;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 12/01."
+TA-999-001810;aduana;13/01 07:48;jefe de tráfico;;Se reprograma para el 16/01.
+TA-999-001827;aduana;27/01 14:51;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-001843;CEDI;08/01 15:32;operario de bodega;OP-7100;"Faltó producto en el picking; se reprograma al 12/01."
+TA-999-001853;CEDI;20/01 14:17;operario de bodega;OP-2387;Las estibas no estaban listas a la hora de cargue.
+TA-999-001859;aduana;16/01 09:00;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 21/01.
+TA-999-001877;aduana;26/01 16:55;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-001897;última milla;04/01 08:21;auxiliar de entregas;AX-1266;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-001919;última milla;07/01 08:37;auxiliar de entregas;AX-7295;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-001920;última milla;12/01 07:26;auxiliar de entregas;AX-1196;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-001926;CEDI;06/01 03:45;operario de bodega;OP-6299;Se reprograma para el 08/01: no alcanzó el despacho del día.
+TA-999-001938;CEDI;26/01 19:19;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 30/01."
+TA-999-001943;última milla;05/01 08:02;auxiliar de entregas;AX-1196;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-001946;aduana;08/01 14:26;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 11/01.
+TA-999-001962;aduana;25/12 04:39;agente de servicio al cliente;;El cliente pidió pasar la entrega al 05/01.
+TA-999-001989;CEDI;06/01 08:08;jefe de tráfico;;Reprogramado.
+TA-999-001990;CEDI;10/01 04:11;operario de bodega;OP-2710;"Faltó producto en el picking; se reprograma al 13/01."
+TA-999-001998;última milla;12/01 06:24;auxiliar de entregas;AX-0378;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-002040;última milla;18/01 08:43;auxiliar de entregas;AX-2437;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-002046;última milla;31/01 07:31;auxiliar de entregas;AX-7817;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-002080;aduana;16/01 06:43;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 26/01.
+TA-999-002117;transporte;27/01 11:20;conductor;CD-5604;"Trancón largo en el tramo; llegó tarde."
+TA-999-002121;última milla;17/01 08:34;auxiliar de entregas;AX-1196;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-002128;última milla;31/01 09:24;auxiliar de entregas;AX-7129;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-002140;CEDI;04/01 21:44;operario de bodega;OP-4065;El alistamiento terminó tarde.
+TA-999-002141;CEDI;31/12 20:10;agente de servicio al cliente;;El cliente pidió pasar la entrega al 05/01.
+TA-999-002142;CEDI;16/01 10:17;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 23/01.
+TA-999-002167;aduana;01/01 14:47;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-002213;última milla;08/01 06:06;auxiliar de entregas;AX-8416;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-002215;aduana;28/12 01:44;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 08/01."
+TA-999-002236;última milla;07/01 08:18;auxiliar de entregas;AX-1181;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-002241;CEDI;14/01 03:53;operario de bodega;OP-0103;"Faltó producto en el picking; se reprograma al 15/01."
+TA-999-002263;aduana;02/01 01:27;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-002266;CEDI;25/01 07:40;agente de servicio al cliente;;El cliente pidió pasar la entrega al 29/01.
+TA-999-002282;última milla;27/02 06:54;auxiliar de entregas;AX-4825;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-002285;última milla;13/02 07:01;auxiliar de entregas;AX-9234;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-002295;CEDI;28/02 06:49;operario de bodega;OP-6771;Las estibas no estaban listas a la hora de cargue.
+TA-999-002298;última milla;02/02 06:23;auxiliar de entregas;AX-4502;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-002302;CEDI;11/02 05:29;operario de bodega;OP-6742;"Faltó producto en el picking; se reprograma al 14/02."
+TA-999-002313;última milla;28/02 08:02;auxiliar de entregas;AX-4825;El tendero rechazó 3 cajas por empaque dañado.
+TA-999-002315;CEDI;14/02 14:40;agente de servicio al cliente;;El cliente pidió pasar la entrega al 19/02.
+TA-999-002349;transporte;07/02 12:31;conductor;CD-1887;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-002363;aduana;26/01 15:57;jefe de tráfico;;Reprogramado.
+TA-999-002366;CEDI;19/02 11:41;agente de servicio al cliente;;El cliente pidió pasar la entrega al 22/02.
+TA-999-002382;última milla;21/02 08:35;auxiliar de entregas;AX-1790;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-002385;CEDI;15/02 15:54;operario de bodega;OP-8250;Faltante en el picking: salieron 2 estibas menos.
+TA-999-002414;CEDI;09/02 11:45;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 12/02.
+TA-999-002435;aduana;02/02 23:01;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-002472;CEDI;19/02 05:32;operario de bodega;OP-9460;Las estibas no estaban listas a la hora de cargue.
+TA-999-002477;CEDI;21/02 04:49;operario de bodega;OP-5069;"Faltó producto en el picking; se reprograma al 22/02."
+TA-999-002487;CEDI;04/02 04:45;operario de bodega;OP-4929;Se reprograma para el 07/02: no alcanzó el despacho del día.
+TA-999-002504;CEDI;11/02 03:39;operario de bodega;OP-2710;"Faltó producto en el picking; se reprograma al 12/02."
+TA-999-002507;transporte;19/02 11:04;conductor;CD-7506;"Varado por falla mecánica; llegó tarde."
+TA-999-002510;última milla;12/02 09:24;auxiliar de entregas;AX-8161;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-002511;última milla;10/02 07:47;auxiliar de entregas;AX-6115;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-002517;CEDI;25/02 13:52;jefe de tráfico;;Cambio de fecha.
+TA-999-002529;última milla;01/02 07:04;auxiliar de entregas;AX-2399;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-002549;transporte;28/02 10:46;conductor;CD-7968;"Varado por falla mecánica; llegó tarde."
+TA-999-002553;CEDI;19/02 08:10;jefe de tráfico;;Reprogramado.
+TA-999-002554;última milla;05/02 08:46;auxiliar de entregas;AX-8161;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-002558;CEDI;13/02 17:31;agente de servicio al cliente;;El cliente pidió pasar la entrega al 17/02.
+TA-999-002562;aduana;23/02 20:42;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-002571;CEDI;17/02 03:16;operario de bodega;OP-7100;"Faltó producto en el picking; se reprograma al 19/02."
+TA-999-002602;aduana;08/02 16:07;jefe de tráfico;;Se reprograma para el 19/02.
+TA-999-002620;transporte;09/02 10:40;conductor;CD-6644;"Varado por falla mecánica; llegó tarde."
+TA-999-002625;última milla;11/02 07:44;auxiliar de entregas;AX-1181;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-002639;CEDI;04/02 00:17;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 08/02."
+TA-999-002673;CEDI;12/02 03:57;operario de bodega;OP-5928;"Faltó producto en el picking; se reprograma al 13/02."
+TA-999-002707;CEDI;01/02 05:11;operario de bodega;OP-2710;Se reprograma para el 02/02: no alcanzó el despacho del día.
+TA-999-002721;última milla;03/02 06:41;auxiliar de entregas;AX-8554;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-002728;CEDI;21/02 00:26;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 26/02."
+TA-999-002759;CEDI;03/02 01:58;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 06/02.
+TA-999-002762;CEDI;07/02 15:34;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 13/02."
+TA-999-002777;última milla;21/02 08:40;auxiliar de entregas;AX-2437;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-002799;CEDI;23/02 05:36;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 27/02.
+TA-999-002820;última milla;17/02 06:57;auxiliar de entregas;AX-7129;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-002831;transporte;18/02 07:37;conductor;CD-5205;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-002857;última milla;18/02 08:12;auxiliar de entregas;AX-4502;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-002864;CEDI;10/02 03:43;operario de bodega;OP-4388;"Faltó producto en el picking; se reprograma al 13/02."
+TA-999-002868;última milla;21/02 09:03;auxiliar de entregas;AX-2399;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-002890;CEDI;10/02 22:51;agente de servicio al cliente;;El cliente pidió pasar la entrega al 15/02.
+TA-999-002920;transporte;13/02 08:43;conductor;CD-5205;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-002929;transporte;25/02 14:11;conductor;CD-0073;"Varado por falla mecánica; llegó tarde al puerto."
+TA-999-002951;transporte;15/02 12:43;conductor;CD-4974;"Trancón largo en el tramo; llegó tarde."
+TA-999-002959;CEDI;03/02 05:04;operario de bodega;OP-7100;"Faltó producto en el picking; se reprograma al 06/02."
+TA-999-002966;última milla;23/02 06:54;auxiliar de entregas;AX-1266;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-002969;última milla;18/02 07:53;auxiliar de entregas;AX-8416;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-002981;CEDI;07/02 07:14;agente de servicio al cliente;;El cliente pidió pasar la entrega al 11/02.
+TA-999-002987;CEDI;14/02 13:16;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 17/02.
+TA-999-002994;última milla;04/02 07:39;auxiliar de entregas;AX-9370;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-003011;transporte;25/02 08:04;conductor;CD-0705;"Falló el equipo de frío del vehículo durante el viaje; calidad del cliente retiene 3 cajas hasta decidir."
+TA-999-003755;CEDI;07/04 10:13;operario de bodega;OP-7186;La ola de picking cerró tarde.
+TA-999-003760;CEDI;12/04 14:32;operario de bodega;OP-4669;El alistamiento terminó tarde.
+TA-999-003772;CEDI;26/04 04:25;operario de bodega;OP-8250;Faltante en el picking: salieron 8 cajas menos.
+TA-999-003800;última milla;14/04 08:34;auxiliar de entregas;AX-5067;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-003809;CEDI;16/04 05:16;operario de bodega;OP-6173;"Faltó producto en el picking; se reprograma al 19/04."
+TA-999-003817;última milla;03/04 09:17;auxiliar de entregas;AX-8416;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-003830;CEDI;09/04 03:40;operario de bodega;OP-5519;Se reprograma para el 11/04: no alcanzó el despacho del día.
+TA-999-003832;última milla;13/04 07:04;auxiliar de entregas;AX-1196;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-003852;CEDI;05/04 04:28;operario de bodega;OP-5069;Faltante en el picking: salieron 4 cajas menos.
+TA-999-003856;CEDI;02/04 14:09;jefe de tráfico;;Reprogramado.
+TA-999-003871;CEDI;27/04 16:00;operario de bodega;OP-1739;El alistamiento terminó tarde.
+TA-999-003891;CEDI;22/04 11:30;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 24/04.
+TA-999-003892;CEDI;16/04 03:44;operario de bodega;OP-0957;Se reprograma para el 18/04: no alcanzó el despacho del día.
+TA-999-003916;última milla;30/04 06:28;auxiliar de entregas;AX-8300;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-003917;última milla;16/04 08:14;auxiliar de entregas;AX-1196;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-003923;aduana;21/04 02:22;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-003937;CEDI;01/04 15:17;agente de servicio al cliente;;El cliente pidió pasar la entrega al 05/04.
+TA-999-003964;última milla;20/04 06:57;auxiliar de entregas;AX-7581;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-003976;aduana;13/04 11:20;agente de servicio al cliente;;El cliente pidió pasar la entrega al 17/04.
+TA-999-003980;CEDI;16/04 03:58;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 20/04."
+TA-999-003984;aduana;11/04 16:45;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-003990;aduana;30/03 23:43;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 09/04."
+TA-999-004009;CEDI;14/04 00:17;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 18/04.
+TA-999-004043;última milla;11/04 08:12;auxiliar de entregas;AX-0246;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-004046;última milla;11/04 08:22;auxiliar de entregas;AX-9370;El tendero rechazó 6 cajas por empaque dañado.
+TA-999-004058;CEDI;26/04 03:52;operario de bodega;OP-6742;Se reprograma para el 27/04: no alcanzó el despacho del día.
+TA-999-004062;CEDI;27/04 04:18;agente de servicio al cliente;;El cliente pidió pasar la entrega al 30/04.
+TA-999-004092;CEDI;19/04 04:07;operario de bodega;OP-9438;Se reprograma para el 22/04: no alcanzó el despacho del día.
+TA-999-004096;última milla;03/04 08:34;auxiliar de entregas;AX-1480;El tendero rechazó 1 caja por empaque dañado.
+TA-999-004102;última milla;27/04 08:08;auxiliar de entregas;AX-8554;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-004103;transporte;14/04 02:24;conductor;CD-8166;"Trancón largo en el tramo; llegó tarde."
+TA-999-004122;CEDI;04/04 08:06;agente de servicio al cliente;;Reprogramado.
+TA-999-004158;CEDI;07/04 14:05;jefe de tráfico;;Reprogramado.
+TA-999-004164;aduana;22/04 15:58;agente de servicio al cliente;;Se reprograma para el 01/05.
+TA-999-004170;última milla;09/04 06:27;auxiliar de entregas;AX-3013;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-004171;CEDI;11/04 16:04;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 16/04."
+TA-999-004178;última milla;03/04 07:03;auxiliar de entregas;AX-5067;El tendero rechazó 11 cajas por empaque dañado.
+TA-999-004185;última milla;25/04 06:52;auxiliar de entregas;AX-1181;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-004219;transporte;29/04 12:41;conductor;CD-6483;"Trancón largo en el tramo; llegó tarde."
+TA-999-004221;última milla;26/04 07:51;auxiliar de entregas;AX-2022;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-004242;CEDI;26/04 04:44;operario de bodega;OP-9747;Se reprograma para el 27/04: no alcanzó el despacho del día.
+TA-999-004254;CEDI;01/04 03:42;operario de bodega;OP-5274;"Faltó producto en el picking; se reprograma al 04/04."
+TA-999-004272;aduana;26/03 06:02;agente de servicio al cliente;;El cliente pidió pasar la entrega al 06/04.
+TA-999-004279;CEDI;14/04 03:39;operario de bodega;OP-7719;Se reprograma para el 15/04: no alcanzó el despacho del día.
+TA-999-004353;aduana;17/04 07:46;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 27/04.
+TA-999-004357;transporte;19/04 12:27;conductor;CD-2417;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-004360;última milla;15/04 07:12;auxiliar de entregas;AX-6115;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-004384;última milla;21/04 07:14;auxiliar de entregas;AX-8161;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-004393;última milla;05/04 06:27;auxiliar de entregas;AX-1196;El tendero rechazó 8 cajas por empaque dañado.
+TA-999-004408;aduana;23/04 09:02;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-004411;CEDI;14/04 10:30;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 17/04.
+TA-999-004432;CEDI;16/04 03:56;operario de bodega;OP-7744;"Faltó producto en el picking; se reprograma al 18/04."
+TA-999-004445;aduana;02/04 06:49;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-004484;última milla;20/04 06:13;auxiliar de entregas;AX-1106;El tendero rechazó 3 cajas por empaque dañado.
+TA-999-004488;aduana;14/04 00:28;agente de servicio al cliente;;El cliente pidió pasar la entrega al 26/04.
+TA-999-004489;CEDI;04/04 05:58;operario de bodega;OP-7719;Faltante en el picking: salieron 12 cajas menos.
+TA-999-004507;última milla;01/05 08:56;auxiliar de entregas;AX-7581;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-004510;CEDI;06/05 14:06;jefe de tráfico;;Cambio de fecha.
+TA-999-004511;CEDI;07/05 15:04;operario de bodega;OP-8960;Se reprograma para el 11/05: no alcanzó el despacho del día.
+TA-999-004523;última milla;09/05 08:37;auxiliar de entregas;AX-8416;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-004534;transporte;29/05 10:33;conductor;CD-4618;"Varado por falla mecánica; llegó tarde."
+TA-999-004540;CEDI;13/05 04:02;operario de bodega;OP-7361;"Faltó producto en el picking; se reprograma al 14/05."
+TA-999-004541;aduana;29/04 03:58;agente de servicio al cliente;;El cliente pidió pasar la entrega al 08/05.
+TA-999-004549;última milla;18/05 07:22;auxiliar de entregas;AX-4825;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-004552;aduana;11/05 13:54;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 22/05.
+TA-999-004564;transporte;16/05 10:23;conductor;CD-9358;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-004601;transporte;15/05 14:10;conductor;CD-2664;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-004604;última milla;08/05 06:26;auxiliar de entregas;AX-7129;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-004651;aduana;30/05 11:01;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-004661;aduana;22/05 04:10;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-004667;última milla;24/05 07:44;auxiliar de entregas;AX-8300;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-004668;aduana;07/05 11:28;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 17/05."
+TA-999-004693;CEDI;20/05 04:26;operario de bodega;OP-6314;Faltante en el picking: salieron 2 cajas menos.
+TA-999-004731;transporte;04/05 12:28;conductor;CD-4186;"Varado por falla mecánica; llegó tarde."
+TA-999-004746;aduana;06/05 21:56;agente de servicio al cliente;;El cliente pidió pasar la entrega al 18/05.
+TA-999-004758;última milla;18/05 08:28;auxiliar de entregas;AX-9234;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-004768;CEDI;03/05 03:41;agente de servicio al cliente;;El cliente pidió pasar la entrega al 05/05.
+TA-999-004786;CEDI;02/05 08:35;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 07/05.
+TA-999-004800;CEDI;20/05 15:06;operario de bodega;OP-4929;Se reprograma para el 24/05: no alcanzó el despacho del día.
+TA-999-004822;aduana;18/05 16:11;jefe de tráfico;;Cambio de fecha.
+TA-999-004824;transporte;05/05 09:49;conductor;CD-8544;"Varado por falla mecánica; llegó tarde al puerto."
+TA-999-004833;CEDI;09/05 14:04;jefe de tráfico;;Reprogramado.
+TA-999-004840;CEDI;15/05 03:44;operario de bodega;OP-2132;Se reprograma para el 18/05: no alcanzó el despacho del día.
+TA-999-004855;última milla;16/05 07:31;auxiliar de entregas;AX-6115;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-004882;última milla;10/05 08:18;auxiliar de entregas;AX-4825;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-004886;aduana;09/05 16:16;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 20/05."
+TA-999-004903;CEDI;11/05 09:29;operario de bodega;OP-7744;La ola de picking cerró tarde.
+TA-999-004918;CEDI;04/05 14:38;operario de bodega;OP-6173;"Faltó producto en el picking; se reprograma al 08/05."
+TA-999-004920;aduana;01/05 15:59;jefe de tráfico;;Se reprograma para el 12/05.
+TA-999-004921;última milla;03/05 08:56;auxiliar de entregas;AX-2022;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-004936;última milla;24/05 07:48;auxiliar de entregas;AX-4882;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-004945;aduana;14/05 20:39;agente de servicio al cliente;;El cliente pidió pasar la entrega al 26/05.
+TA-999-004962;última milla;17/05 08:25;auxiliar de entregas;AX-4508;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-004967;CEDI;11/05 07:31;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 16/05."
+TA-999-004973;CEDI;30/04 11:17;agente de servicio al cliente;;El cliente pidió pasar la entrega al 04/05.
+TA-999-004994;CEDI;28/05 06:15;operario de bodega;OP-7186;Las estibas no estaban listas a la hora de cargue.
+TA-999-005005;CEDI;29/05 09:49;operario de bodega;OP-8899;Se terminó de alistar después de la hora de cargue.
+TA-999-005008;última milla;20/05 06:34;auxiliar de entregas;AX-7295;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-005021;CEDI;02/05 13:59;agente de servicio al cliente;;Reprogramado.
+TA-999-005044;aduana;23/05 10:51;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 27/05.
+TA-999-005050;CEDI;17/05 03:54;operario de bodega;OP-9077;"Faltó producto en el picking; se reprograma al 18/05."
+TA-999-005074;última milla;30/05 07:21;auxiliar de entregas;AX-1266;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-005084;aduana;13/05 15:01;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-005101;aduana;29/04 10:11;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 08/05."
+TA-999-005134;CEDI;02/05 05:11;operario de bodega;OP-9460;"Faltó producto en el picking; se reprograma al 05/05."
+TA-999-005135;CEDI;28/05 15:37;operario de bodega;OP-7577;"Faltó producto en el picking; se reprograma al 31/05."
+TA-999-005150;última milla;06/05 07:12;auxiliar de entregas;AX-1480;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-005153;última milla;10/05 08:52;auxiliar de entregas;AX-8092;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-005155;última milla;30/05 08:06;auxiliar de entregas;AX-9574;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-005182;CEDI;07/05 04:32;operario de bodega;OP-0262;Se reprograma para el 10/05: no alcanzó el despacho del día.
+TA-999-005189;transporte;21/05 08:09;conductor;CD-8096;"Varado por falla mecánica; llegó tarde."
+TA-999-005195;transporte;18/05 10:55;conductor;CD-2273;"Varado por falla mecánica; llegó tarde."
+TA-999-005214;transporte;06/05 11:58;conductor;CD-9788;"Varado por falla mecánica; llegó tarde."
+TA-999-005232;última milla;25/05 08:28;auxiliar de entregas;AX-4825;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-005240;última milla;09/05 06:12;auxiliar de entregas;AX-2399;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-005994;última milla;17/07 06:28;auxiliar de entregas;AX-4508;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-005997;última milla;24/07 07:50;auxiliar de entregas;AX-9234;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-006017;aduana;16/07 16:02;agente de servicio al cliente;;Se reprograma para el 27/07.
+TA-999-006022;CEDI;14/07 23:33;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 17/07."
+TA-999-006035;última milla;15/07 07:06;auxiliar de entregas;AX-9358;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-006044;aduana;27/07 15:47;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-006050;última milla;16/07 07:00;auxiliar de entregas;AX-0378;El tendero rechazó 1 caja por empaque dañado.
+TA-999-006062;última milla;20/07 07:12;auxiliar de entregas;AX-4502;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-006066;CEDI;12/07 16:55;agente de servicio al cliente;;El cliente pidió pasar la entrega al 17/07.
+TA-999-006068;última milla;13/07 08:52;auxiliar de entregas;AX-2123;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-006079;CEDI;29/07 03:07;operario de bodega;OP-6742;Se reprograma para el 31/07: no alcanzó el despacho del día.
+TA-999-006117;CEDI;05/07 10:26;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 07/07.
+TA-999-006121;CEDI;18/07 05:05;operario de bodega;OP-9747;Las estibas no estaban listas a la hora de cargue.
+TA-999-006123;CEDI;12/07 18:36;operario de bodega;OP-0957;Las estibas no estaban listas a la hora de cargue.
+TA-999-006140;CEDI;29/06 07:58;agente de servicio al cliente;;Se reprograma para el 04/07.
+TA-999-006153;aduana;21/07 16:18;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-006178;CEDI;23/07 05:19;operario de bodega;OP-7711;"Faltó producto en el picking; se reprograma al 26/07."
+TA-999-006180;CEDI;05/07 04:14;operario de bodega;OP-5734;Se reprograma para el 06/07: no alcanzó el despacho del día.
+TA-999-006236;transporte;18/07 10:57;conductor;CD-7506;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-006252;aduana;18/07 11:24;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 30/07."
+TA-999-006276;CEDI;25/07 19:45;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 30/07."
+TA-999-006284;transporte;03/07 06:49;conductor;CD-3143;"El vehículo no estaba cubierto y no se pudo cargar a la hora; salió tarde."
+TA-999-006286;CEDI;27/07 03:14;operario de bodega;OP-2387;"Faltó producto en el picking; se reprograma al 28/07."
+TA-999-006289;última milla;02/07 07:37;auxiliar de entregas;AX-6115;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-006296;última milla;07/07 08:25;auxiliar de entregas;AX-8416;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-006300;CEDI;05/07 13:49;jefe de tráfico;;Reprogramado.
+TA-999-006320;última milla;10/07 08:16;auxiliar de entregas;AX-7817;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-006357;CEDI;25/07 08:49;agente de servicio al cliente;;El cliente pidió pasar la entrega al 29/07.
+TA-999-006361;última milla;05/07 08:16;auxiliar de entregas;AX-2123;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-006379;aduana;30/06 03:26;agente de servicio al cliente;;El cliente pidió pasar la entrega al 09/07.
+TA-999-006399;transporte;07/07 11:18;conductor;CD-4818;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-006404;última milla;14/07 09:11;auxiliar de entregas;AX-3013;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-006436;transporte;28/07 13:29;jefe de tráfico;;"No hubo vehículo disponible; se pasa al 29/07."
+TA-999-006462;última milla;17/07 07:47;auxiliar de entregas;AX-1480;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-006468;última milla;25/07 07:34;auxiliar de entregas;AX-0704;El tendero rechazó 4 cajas por empaque dañado.
+TA-999-006474;CEDI;11/07 14:31;operario de bodega;OP-4065;Se reprograma para el 13/07: no alcanzó el despacho del día.
+TA-999-006480;CEDI;14/07 11:31;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 20/07."
+TA-999-006508;aduana;26/07 22:46;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-006531;última milla;30/07 06:52;auxiliar de entregas;AX-9234;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-006541;CEDI;23/07 03:29;operario de bodega;OP-2926;Se reprograma para el 24/07: no alcanzó el despacho del día.
+TA-999-006548;CEDI;21/07 03:23;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 23/07."
+TA-999-006551;CEDI;10/07 15:26;agente de servicio al cliente;;El cliente pidió pasar la entrega al 17/07.
+TA-999-006558;última milla;30/07 08:57;auxiliar de entregas;AX-8554;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-006573;CEDI;30/06 14:38;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 05/07."
+TA-999-006578;CEDI;04/07 05:34;operario de bodega;OP-2926;Se reprograma para el 07/07: no alcanzó el despacho del día.
+TA-999-006591;última milla;18/07 08:41;auxiliar de entregas;AX-4421;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-006595;CEDI;21/07 14:37;operario de bodega;OP-3667;"Faltó producto en el picking; se reprograma al 24/07."
+TA-999-006613;zona franca;07/07 09:49;jefe de inventario de zona franca;;El retiro de la zona franca se demoró por la conciliación del movimiento.
+TA-999-006637;CEDI;08/07 15:57;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 11/07.
+TA-999-006638;CEDI;26/07 04:31;operario de bodega;OP-4669;Faltante en el picking: salieron 12 cajas menos.
+TA-999-006657;última milla;22/07 06:47;auxiliar de entregas;AX-7295;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-006676;aduana;16/07 15:59;agente de servicio al cliente;;Reprogramado.
+TA-999-006677;última milla;17/07 05:55;auxiliar de entregas;AX-4508;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-006693;CEDI;27/07 04:33;operario de bodega;OP-9438;Faltante en el picking: salieron 4 cajas menos.
+TA-999-006695;aduana;10/07 16:19;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-006699;CEDI;04/07 14:05;jefe de tráfico;;Cambio de fecha.
+TA-999-006714;CEDI;29/08 16:26;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 03/09.
+TA-999-006734;última milla;29/08 06:06;auxiliar de entregas;AX-0378;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-006736;última milla;25/08 08:18;auxiliar de entregas;AX-9358;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-006754;CEDI;29/08 03:38;operario de bodega;OP-1673;Se reprograma para el 30/08: no alcanzó el despacho del día.
+TA-999-006769;CEDI;27/08 13:58;jefe de tráfico;;Reprogramado.
+TA-999-006773;CEDI;16/08 02:46;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 20/08."
+TA-999-006784;CEDI;28/08 03:04;operario de bodega;OP-9747;Se reprograma para el 31/08: no alcanzó el despacho del día.
+TA-999-006817;CEDI;14/08 00:09;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 20/08.
+TA-999-006824;CEDI;10/08 13:58;jefe de tráfico;;Se reprograma para el 12/08.
+TA-999-006833;CEDI;07/08 05:17;operario de bodega;OP-7186;Se reprograma para el 09/08: no alcanzó el despacho del día.
+TA-999-006835;última milla;20/08 07:49;auxiliar de entregas;AX-0341;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-006836;última milla;29/08 06:18;auxiliar de entregas;AX-4825;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-006899;CEDI;31/08 06:28;operario de bodega;OP-3250;El alistamiento terminó tarde.
+TA-999-006924;aduana;14/08 07:52;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 17/08.
+TA-999-006927;última milla;01/08 06:38;auxiliar de entregas;AX-0341;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-006965;aduana;18/08 18:03;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 31/08."
+TA-999-006982;CEDI;17/08 04:02;operario de bodega;OP-2132;"Faltó producto en el picking; se reprograma al 19/08."
+TA-999-006992;transporte;10/08 06:10;conductor;CD-8920;"Varado por falla mecánica; llegó tarde."
+TA-999-007005;CEDI;21/08 03:38;operario de bodega;OP-4929;Se reprograma para el 24/08: no alcanzó el despacho del día.
+TA-999-007014;transporte;04/08 10:19;conductor;CD-3799;"Varado por falla mecánica; llegó tarde."
+TA-999-007016;última milla;21/08 09:06;auxiliar de entregas;AX-1790;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-007030;CEDI;07/08 09:54;operario de bodega;OP-2132;Las estibas no estaban listas a la hora de cargue.
+TA-999-007057;CEDI;31/08 03:59;operario de bodega;OP-2710;"Faltó producto en el picking; se reprograma al 02/09."
+TA-999-007060;aduana;17/08 02:29;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 29/08."
+TA-999-007069;última milla;16/08 08:55;auxiliar de entregas;AX-8092;El tendero rechazó 1 caja por empaque dañado.
+TA-999-007079;aduana;18/08 00:21;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-007081;transporte;25/08 12:09;conductor;CD-8096;"Trancón largo en el tramo; llegó tarde."
+TA-999-007084;última milla;10/08 06:47;auxiliar de entregas;AX-7581;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-007102;CEDI;18/08 15:05;agente de servicio al cliente;;El cliente pidió pasar la entrega al 23/08.
+TA-999-007132;aduana;01/08 15:38;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-007136;CEDI;20/08 03:29;operario de bodega;OP-9438;Se reprograma para el 23/08: no alcanzó el despacho del día.
+TA-999-007138;CEDI;30/07 16:24;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 04/08."
+TA-999-007141;aduana;20/08 22:59;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-007146;CEDI;14/08 07:59;jefe de tráfico;;Cambio de fecha.
+TA-999-007165;última milla;10/08 08:29;auxiliar de entregas;AX-2437;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-007169;aduana;24/08 16:47;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-007181;aduana;04/08 11:51;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 14/08."
+TA-999-007186;última milla;20/08 06:49;auxiliar de entregas;AX-1790;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-007217;última milla;06/08 08:06;auxiliar de entregas;AX-5371;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-007219;zona franca;03/08 09:28;jefe de inventario de zona franca;;El retiro de la zona franca se demoró por la conciliación del movimiento.
+TA-999-007226;última milla;15/08 08:57;auxiliar de entregas;AX-2399;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-007229;CEDI;15/08 01:01;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 18/08."
+TA-999-007240;aduana;20/08 07:03;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-007248;transporte;14/08 10:15;conductor;CD-5770;"Trancón largo en el tramo; llegó tarde."
+TA-999-007254;aduana;26/08 15:31;auxiliar de aduanas;;"El contenedor refrigerado esperó el levante más de lo previsto y su conexión eléctrica falló un tiempo; calidad del cliente retiene 4 cajas hasta decidir."
+TA-999-007263;última milla;19/08 09:03;auxiliar de entregas;AX-7129;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-007271;aduana;25/08 15:45;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-007276;transporte;10/08 02:55;conductor;CD-8326;"Varado por falla mecánica; llegó tarde."
+TA-999-007277;última milla;23/08 08:49;auxiliar de entregas;AX-6963;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-007307;CEDI;30/08 04:39;operario de bodega;OP-7803;"Faltó producto en el picking; se reprograma al 02/09."
+TA-999-007315;CEDI;04/08 01:55;agente de servicio al cliente;;El cliente pidió pasar la entrega al 08/08.
+TA-999-007336;transporte;04/08 06:33;conductor;CD-4186;"Trancón largo en el tramo; llegó tarde."
+TA-999-007349;última milla;03/08 07:21;auxiliar de entregas;AX-2022;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-007365;aduana;09/08 02:52;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 20/08.
+TA-999-007370;CEDI;28/08 15:32;operario de bodega;OP-4929;Las estibas no estaban listas a la hora de cargue.
+TA-999-007385;transporte;26/08 08:22;conductor;CD-0073;"Varado por falla mecánica; llegó tarde al puerto."
+TA-999-007391;CEDI;20/08 07:56;jefe de tráfico;;Cambio de fecha.
+TA-999-007403;última milla;26/08 08:30;auxiliar de entregas;AX-8416;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-007415;última milla;22/08 08:42;auxiliar de entregas;AX-2437;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-007420;última milla;06/08 07:11;auxiliar de entregas;AX-1196;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-007423;CEDI;09/08 03:01;operario de bodega;OP-1739;Se reprograma para el 12/08: no alcanzó el despacho del día.
+TA-999-007427;aduana;01/08 15:53;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-008177;CEDI;20/10 06:51;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 26/10."
+TA-999-008182;última milla;10/10 07:58;auxiliar de entregas;AX-9234;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-008210;última milla;07/10 09:27;auxiliar de entregas;AX-0246;"No se pudo entrar a la zona a la hora; se entregó al día siguiente."
+TA-999-008214;aduana;03/10 15:16;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-008246;aduana;15/10 09:31;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 26/10.
+TA-999-008257;última milla;25/10 09:06;auxiliar de entregas;AX-8416;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-008278;CEDI;22/10 05:46;operario de bodega;OP-0154;"Una falla de energía detuvo la cámara fría y el respaldo tardó en arrancar; calidad del cliente retiene 3 cajas hasta decidir."
+TA-999-008289;aduana;21/10 15:57;agente de servicio al cliente;;Reprogramado.
+TA-999-008297;aduana;02/10 20:43;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 08/10."
+TA-999-008305;CEDI;19/10 05:19;operario de bodega;OP-7100;Se reprograma para el 22/10: no alcanzó el despacho del día.
+TA-999-008314;CEDI;30/09 07:41;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 02/10.
+TA-999-008332;zona franca;25/10 10:01;jefe de inventario de zona franca;;El retiro de la zona franca se demoró por la conciliación del movimiento.
+TA-999-008371;aduana;11/10 15:50;agente de servicio al cliente;;Cambio de fecha.
+TA-999-008399;CEDI;15/10 04:26;operario de bodega;OP-2926;Faltante en el picking: salió 1 caja menos.
+TA-999-008404;CEDI;23/10 14:32;operario de bodega;OP-2926;Se reprograma para el 26/10: no alcanzó el despacho del día.
+TA-999-008429;aduana;10/10 11:21;agente de servicio al cliente;;El cliente pidió pasar la entrega al 13/10.
+TA-999-008434;CEDI;25/10 04:47;operario de bodega;OP-5678;"Faltó producto en el picking; se reprograma al 27/10."
+TA-999-008437;aduana;08/10 01:24;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-008443;aduana;19/10 00:21;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 29/10."
+TA-999-008477;CEDI;09/10 12:41;agente de servicio al cliente;;El cliente pidió pasar la entrega al 14/10.
+TA-999-008485;CEDI;22/10 05:59;operario de bodega;OP-1673;Faltante en el picking: salieron 12 cajas menos.
+TA-999-008492;última milla;09/10 07:55;auxiliar de entregas;AX-2523;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-008496;transporte;31/10 12:49;jefe de tráfico;;"No hubo vehículo disponible; se pasa al 02/11."
+TA-999-008498;transporte;12/10 18:51;conductor;CD-3799;"El vehículo no estaba cubierto y no se pudo cargar a la hora; salió tarde."
+TA-999-008514;CEDI;31/10 05:23;operario de bodega;OP-8960;Se reprograma para el 02/11: no alcanzó el despacho del día.
+TA-999-008523;última milla;24/10 08:58;auxiliar de entregas;AX-5067;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-008540;última milla;14/10 08:46;auxiliar de entregas;AX-4882;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-008551;aduana;23/10 19:42;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 28/10.
+TA-999-008560;última milla;23/10 06:39;auxiliar de entregas;AX-9358;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-008573;transporte;01/11 07:19;conductor;CD-0073;"Trancón largo en el tramo; llegó tarde."
+TA-999-008584;última milla;19/10 08:55;auxiliar de entregas;AX-1106;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-008600;última milla;07/10 08:24;auxiliar de entregas;AX-4508;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-008615;CEDI;29/10 04:54;operario de bodega;OP-7038;Se reprograma para el 30/10: no alcanzó el despacho del día.
+TA-999-008622;CEDI;21/10 08:56;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 24/10."
+TA-999-008630;última milla;16/10 08:34;auxiliar de entregas;AX-1480;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-008634;última milla;02/10 09:23;auxiliar de entregas;AX-9234;El tendero rechazó 1 caja por empaque dañado.
+TA-999-008636;última milla;27/10 08:30;auxiliar de entregas;AX-8554;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-008638;transporte;04/10 08:13;conductor;CD-4721;"Varado por falla mecánica; llegó tarde."
+TA-999-008647;última milla;26/10 06:20;auxiliar de entregas;AX-4825;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-008648;última milla;25/10 06:20;auxiliar de entregas;AX-0378;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-008669;CEDI;28/10 15:54;operario de bodega;OP-1673;Faltante en el picking: salieron 2 estibas menos.
+TA-999-008677;última milla;19/10 08:56;auxiliar de entregas;AX-8300;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-008686;aduana;01/11 04:35;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-008699;CEDI;09/10 14:08;agente de servicio al cliente;;Cambio de fecha.
+TA-999-008707;CEDI;17/10 04:23;operario de bodega;OP-0103;Faltante en el picking: salió 1 caja menos.
+TA-999-008720;CEDI;30/10 15:10;operario de bodega;OP-0262;Se reprograma para el 02/11: no alcanzó el despacho del día.
+TA-999-008761;CEDI;31/10 12:40;operario de bodega;OP-9300;El alistamiento terminó tarde.
+TA-999-008787;transporte;09/10 11:40;conductor;CD-3143;"Varado por falla mecánica; llegó tarde."
+TA-999-008803;CEDI;10/10 04:32;operario de bodega;OP-1034;"Faltó producto en el picking; se reprograma al 12/10."
+TA-999-008804;última milla;15/10 06:48;auxiliar de entregas;AX-0246;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-008828;última milla;23/10 06:21;auxiliar de entregas;AX-5067;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-008830;CEDI;17/10 22:31;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 24/10.
+TA-999-008846;última milla;01/11 05:56;auxiliar de entregas;AX-9234;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-008877;aduana;22/10 15:32;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-008899;CEDI;22/10 08:20;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 26/10."
+TA-999-008911;CEDI;21/10 03:24;operario de bodega;OP-1034;Se reprograma para el 24/10: no alcanzó el despacho del día.
+TA-999-008915;CEDI;03/10 19:44;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 08/10."
+TA-999-008918;CEDI;19/10 14:10;jefe de tráfico;;Cambio de fecha.
+TA-999-008925;CEDI;23/11 05:46;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 27/11."
+TA-999-008939;CEDI;28/11 13:49;agente de servicio al cliente;;Cambio de fecha.
+TA-999-008957;aduana;05/11 01:38;agente de servicio al cliente;;El cliente pidió pasar la entrega al 16/11.
+TA-999-008989;aduana;04/11 16:42;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-008993;última milla;23/11 06:51;auxiliar de entregas;AX-8554;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-009008;CEDI;18/11 05:56;operario de bodega;OP-7803;El alistamiento terminó tarde.
+TA-999-009015;última milla;27/11 08:40;auxiliar de entregas;AX-1196;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-009030;CEDI;28/11 13:57;agente de servicio al cliente;;Se reprograma para el 30/11.
+TA-999-009050;última milla;16/11 06:42;auxiliar de entregas;AX-0341;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009064;CEDI;02/11 09:13;operario de bodega;OP-4065;Las estibas no estaban listas a la hora de cargue.
+TA-999-009073;CEDI;11/11 04:12;operario de bodega;OP-0572;Se reprograma para el 14/11: no alcanzó el despacho del día.
+TA-999-009100;última milla;02/11 08:03;auxiliar de entregas;AX-9234;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009104;última milla;21/11 08:54;auxiliar de entregas;AX-0704;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-009114;transporte;22/11 07:12;conductor;CD-8166;"Trancón largo en el tramo; llegó tarde."
+TA-999-009124;transporte;18/11 07:28;conductor;CD-2273;"Trancón largo en el tramo; llegó tarde."
+TA-999-009154;CEDI;26/11 19:25;agente de servicio al cliente;;El cliente pidió pasar la entrega al 30/11.
+TA-999-009163;CEDI;30/11 03:57;operario de bodega;OP-1784;Se reprograma para el 03/12: no alcanzó el despacho del día.
+TA-999-009179;CEDI;08/11 14:45;operario de bodega;OP-4929;"Faltó producto en el picking; se reprograma al 10/11."
+TA-999-009188;última milla;17/11 09:14;auxiliar de entregas;AX-7295;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-009196;aduana;12/11 16:54;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-009211;última milla;27/11 08:39;auxiliar de entregas;AX-9358;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-009214;transporte;09/11 10:43;conductor;CD-4358;"Trancón largo en el tramo; llegó tarde."
+TA-999-009233;CEDI;24/11 04:09;operario de bodega;OP-1739;Se reprograma para el 27/11: no alcanzó el despacho del día.
+TA-999-009242;CEDI;26/11 14:37;operario de bodega;OP-6173;Se reprograma para el 30/11: no alcanzó el despacho del día.
+TA-999-009244;última milla;12/11 09:47;auxiliar de entregas;AX-8092;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-009259;CEDI;22/11 09:56;operario de bodega;OP-2926;Se terminó de alistar después de la hora de cargue.
+TA-999-009263;CEDI;28/11 14:54;operario de bodega;OP-6337;"Faltó producto en el picking; se reprograma al 30/11."
+TA-999-009292;transporte;14/11 07:07;conductor;CD-9788;"El vehículo no estaba cubierto y no se pudo cargar a la hora; salió tarde."
+TA-999-009312;CEDI;30/10 17:05;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 03/11."
+TA-999-009327;última milla;07/11 08:11;auxiliar de entregas;AX-8161;"Tienda cerrada; se volvió a entregar al día siguiente."
+TA-999-009346;última milla;21/11 06:02;auxiliar de entregas;AX-4882;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009353;transporte;08/11 11:39;conductor;CD-8144;"Varado por falla mecánica; llegó tarde."
+TA-999-009362;aduana;17/11 12:16;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 27/11."
+TA-999-009404;aduana;19/11 23:41;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-009426;aduana;01/11 05:41;agente de servicio al cliente;;El cliente pidió pasar la entrega al 10/11.
+TA-999-009436;CEDI;25/11 15:12;operario de bodega;OP-1673;Se reprograma para el 27/11: no alcanzó el despacho del día.
+TA-999-009438;aduana;10/11 02:58;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-009450;CEDI;15/11 02:47;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 19/11."
+TA-999-009457;CEDI;28/11 08:11;jefe de tráfico;;Se reprograma para el 02/12.
+TA-999-009473;CEDI;18/11 21:03;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 24/11.
+TA-999-009478;CEDI;25/11 13:56;agente de servicio al cliente;;Cambio de fecha.
+TA-999-009506;última milla;02/11 06:54;auxiliar de entregas;AX-2523;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009511;última milla;05/11 08:03;auxiliar de entregas;AX-7581;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-009517;última milla;01/11 08:01;auxiliar de entregas;AX-1181;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009526;CEDI;16/11 08:11;agente de servicio al cliente;;Reprogramado.
+TA-999-009532;aduana;22/11 15:40;agente de servicio al cliente;;El cliente pidió pasar la entrega al 28/11.
+TA-999-009549;transporte;09/11 17:21;conductor;CD-5759;"Varado por falla mecánica; llegó tarde al puerto."
+TA-999-009553;última milla;27/11 08:34;auxiliar de entregas;AX-8092;El tendero rechazó 3 cajas por empaque dañado.
+TA-999-009557;CEDI;26/11 04:35;operario de bodega;OP-6337;Faltante en el picking: salieron 4 cajas menos.
+TA-999-009572;última milla;04/11 06:29;auxiliar de entregas;AX-4882;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-009591;aduana;01/12 02:45;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-009592;CEDI;11/11 05:15;operario de bodega;OP-2387;Se reprograma para el 12/11: no alcanzó el despacho del día.
+TA-999-009620;transporte;26/11 11:51;conductor;CD-5770;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-009628;aduana;06/11 13:14;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 18/11.
+TA-999-009632;CEDI;12/11 03:18;operario de bodega;OP-0262;Se reprograma para el 14/11: no alcanzó el despacho del día.
+TA-999-009638;CEDI;21/11 05:42;operario de bodega;OP-3667;Las estibas no estaban listas a la hora de cargue.
+TA-999-009641;última milla;19/11 06:49;auxiliar de entregas;AX-1266;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009652;CEDI;31/10 20:19;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 06/11.
+TA-999-009655;última milla;19/11 07:28;auxiliar de entregas;AX-7295;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-009669;última milla;02/11 06:38;auxiliar de entregas;AX-1181;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-009683;CEDI;25/11 05:02;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 27/11."
+TA-999-009688;transporte;24/11 11:59;conductor;CD-1896;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-009694;CEDI;19/12 19:31;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 23/12."
+TA-999-009696;CEDI;30/11 10:30;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 03/12."
+TA-999-009702;CEDI;25/12 05:57;operario de bodega;OP-4929;Faltante en el picking: salieron 4 cajas menos.
+TA-999-009707;última milla;28/12 06:32;auxiliar de entregas;AX-9574;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-009731;transporte;25/12 13:08;jefe de tráfico;;"No hubo vehículo disponible; se pasa al 26/12."
+TA-999-009742;CEDI;10/12 15:26;operario de bodega;OP-5519;"Faltó producto en el picking; se reprograma al 13/12."
+TA-999-009746;CEDI;08/12 11:35;operario de bodega;OP-0103;Se terminó de alistar después de la hora de cargue.
+TA-999-009764;CEDI;25/12 15:57;operario de bodega;OP-1673;Faltante en el picking: salió 1 estiba menos.
+TA-999-009765;CEDI;04/12 15:45;operario de bodega;OP-3201;Faltante en el picking: salió 1 estiba menos.
+TA-999-009775;última milla;17/12 08:23;auxiliar de entregas;AX-7581;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-009792;CEDI;19/12 09:38;operario de bodega;OP-7577;La ola de picking cerró tarde.
+TA-999-009807;última milla;03/12 08:58;auxiliar de entregas;AX-7129;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-009815;CEDI;02/12 10:47;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 05/12.
+TA-999-009818;CEDI;18/12 11:13;operario de bodega;OP-6771;Se terminó de alistar después de la hora de cargue.
+TA-999-009828;CEDI;06/12 13:50;jefe de tráfico;;Cambio de fecha.
+TA-999-009829;CEDI;17/12 12:12;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 21/12.
+TA-999-009838;CEDI;21/12 09:48;agente de servicio al cliente;;El cliente pidió pasar la entrega al 25/12.
+TA-999-009840;CEDI;16/12 04:18;operario de bodega;OP-9106;Faltante en el picking: salieron 2 cajas menos.
+TA-999-009860;CEDI;13/12 05:40;operario de bodega;OP-2710;Las estibas no estaban listas a la hora de cargue.
+TA-999-009867;transporte;17/12 11:44;conductor;CD-7313;"Trancón largo en el tramo; llegó tarde."
+TA-999-009879;CEDI;10/12 04:26;operario de bodega;OP-4929;Faltante en el picking: salieron 4 cajas menos.
+TA-999-009896;última milla;19/12 06:44;auxiliar de entregas;AX-9234;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-009901;aduana;16/12 16:03;agente de servicio al cliente;;Se reprograma para el 26/12.
+TA-999-009908;última milla;12/12 06:15;auxiliar de entregas;AX-0704;El tendero rechazó 3 cajas por empaque dañado.
+TA-999-009936;CEDI;13/12 04:18;operario de bodega;OP-7100;Faltante en el picking: salieron 2 cajas menos.
+TA-999-009945;CEDI;19/12 13:39;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 24/12.
+TA-999-009950;CEDI;24/12 10:37;operario de bodega;OP-4065;Las estibas no estaban listas a la hora de cargue.
+TA-999-009968;CEDI;17/12 09:12;operario de bodega;OP-2926;Se terminó de alistar después de la hora de cargue.
+TA-999-009969;CEDI;17/12 04:29;operario de bodega;OP-7577;Faltante en el picking: salieron 8 cajas menos.
+TA-999-009987;última milla;27/12 08:19;auxiliar de entregas;AX-1181;El tendero rechazó 2 cajas por empaque dañado.
+TA-999-009994;CEDI;09/12 04:16;operario de bodega;OP-8250;Faltante en el picking: salieron 6 cajas menos.
+TA-999-009998;CEDI;27/12 04:33;operario de bodega;OP-7719;Faltante en el picking: salieron 5 cajas menos.
+TA-999-010002;CEDI;25/12 04:40;operario de bodega;OP-5069;Se reprograma para el 28/12: no alcanzó el despacho del día.
+TA-999-010019;transporte;13/12 10:27;conductor;CD-1763;"Trancón largo en el tramo; llegó tarde."
+TA-999-010030;última milla;03/12 06:40;auxiliar de entregas;AX-8416;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-010047;transporte;18/12 12:27;jefe de tráfico;;"No hubo vehículo disponible; se pasa al 21/12."
+TA-999-010052;CEDI;01/12 14:01;jefe de tráfico;;Cambio de fecha.
+TA-999-010054;última milla;16/12 08:49;auxiliar de entregas;AX-8161;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-010062;última milla;11/12 07:58;auxiliar de entregas;AX-4882;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-010074;CEDI;01/12 03:33;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 04/12.
+TA-999-010077;última milla;08/12 06:31;auxiliar de entregas;AX-2123;El tendero recibió y anotó una caja golpeada, sin faltante.
+TA-999-010083;última milla;23/12 06:30;auxiliar de entregas;AX-6115;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-010090;CEDI;15/12 09:29;operario de bodega;OP-2413;Se terminó de alistar después de la hora de cargue.
+TA-999-010098;CEDI;26/12 04:36;operario de bodega;OP-4388;Faltante en el picking: salieron 2 cajas menos.
+TA-999-010107;última milla;04/12 09:25;auxiliar de entregas;AX-7129;"El tendero pidió dejar el pedido por la puerta de atrás; se entregó completo."
+TA-999-010115;aduana;13/12 16:45;auxiliar de aduanas;;"Diferencia en un documento; hubo que corregirlo antes de seguir."
+TA-999-010130;última milla;13/12 08:48;auxiliar de entregas;AX-9358;El tendero rechazó 2 cajas por empaque dañado.
+TA-999-010157;CEDI;02/12 03:17;operario de bodega;OP-5519;Se reprograma para el 04/12: no alcanzó el despacho del día.
+TA-999-010186;CEDI;21/12 15:07;operario de bodega;OP-5294;"Faltó producto en el picking; se reprograma al 23/12."
+TA-999-010189;aduana;11/12 05:48;auxiliar de aduanas;;"Expediente incompleto: faltaba un documento; se completó días después."
+TA-999-010195;última milla;24/12 06:55;auxiliar de entregas;AX-6963;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-010199;última milla;01/12 06:40;auxiliar de entregas;AX-2123;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-010208;última milla;01/12 07:02;auxiliar de entregas;AX-7129;"Calle cerrada por obra; se entregó a pie desde la esquina, dentro de la ventana."
+TA-999-010215;CEDI;18/12 15:07;operario de bodega;OP-2387;"Faltó producto en el picking; se reprograma al 20/12."
+TA-999-010216;CEDI;23/12 17:56;agente de servicio al cliente;;"El cliente llamó para cambiar la fecha; nueva fecha 28/12."
+TA-999-010238;CEDI;12/12 02:24;agente de servicio al cliente;;El cliente pidió pasar la entrega al 17/12.
+TA-999-010297;última milla;04/12 06:44;auxiliar de entregas;AX-7295;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-010298;CEDI;04/12 18:10;agente de servicio al cliente;;El cliente pidió pasar la entrega al 09/12.
+TA-999-010314;CEDI;22/12 03:26;operario de bodega;OP-2413;Se reprograma para el 23/12: no alcanzó el despacho del día.
+TA-999-010318;última milla;01/12 08:37;auxiliar de entregas;AX-0246;El tendero rechazó 3 cajas por empaque dañado.
+TA-999-010321;CEDI;06/12 03:42;operario de bodega;OP-6742;Se reprograma para el 09/12: no alcanzó el despacho del día.
+TA-999-010323;CEDI;26/12 03:44;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 29/12.
+TA-999-010327;CEDI;27/12 04:20;operario de bodega;OP-2710;Faltante en el picking: salieron 7 cajas menos.
+TA-999-010346;última milla;24/12 08:11;auxiliar de entregas;AX-4502;"Ruta con demasiadas paradas; quedó para el día siguiente."
+TA-999-010356;transporte;15/12 07:45;coordinador HSEQ;;"El registrador de temperatura del envío tenía la calibración vencida; calidad del cliente retiene 8 cajas hasta decidir."
+TA-999-010381;transporte;09/12 12:40;conductor;CD-2798;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-010385;transporte;01/12 12:03;conductor;CD-1896;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-010392;CEDI;29/11 07:59;jefe de tráfico;;Cambio de fecha.
+TA-999-010397;transporte;21/12 16:28;conductor;CD-4186;"El vehículo no estaba cubierto y no se pudo cargar a la hora; salió tarde."
+TA-999-010405;CEDI;14/12 14:11;jefe de tráfico;;Se reprograma para el 16/12.
+TA-999-010407;CEDI;26/12 09:05;operario de bodega;OP-4546;La ola de picking cerró tarde.
+TA-999-010409;aduana;28/11 05:59;agente de servicio al cliente;;Por solicitud del cliente, la entrega se mueve al 10/12.
+TA-999-010423;CEDI;06/12 04:21;operario de bodega;OP-2413;Faltante en el picking: salió 1 caja menos.
+TA-999-010440;CEDI;09/12 21:56;agente de servicio al cliente;;El cliente pidió pasar la entrega al 13/12.
+TA-999-010487;última milla;22/12 08:24;auxiliar de entregas;AX-1578;"El tendero no tenía dónde guardar todo; recibió completo después de reacomodar."
+TA-999-010498;CEDI;21/12 03:29;operario de bodega;OP-7744;Se reprograma para el 23/12: no alcanzó el despacho del día.
+TA-999-010502;transporte;16/12 12:04;conductor;CD-0834;El vehículo salió tarde: no estaba listo a la hora.
+TA-999-010531;última milla;09/12 07:59;auxiliar de entregas;AX-6963;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."
+TA-999-010548;última milla;20/12 08:59;auxiliar de entregas;AX-7581;"Tienda cerrada en el primer intento; se entregó en el segundo, dentro de la ventana."

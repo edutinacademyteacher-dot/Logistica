@@ -220,6 +220,9 @@ Cuatro de ellas cambian de fase en la tabla de `02` (TRA-04, TCT-03, TIC-03 y AD
 | RC-P2 | LOG-CED-01, LOG-CED-04, LOG-TRA-01 y LOG-UMI-03 | Sus fichas usan «la matriz de requisitos de TRC-03» (LOG-CED-04: «construido como skill sobre la matriz de requisitos de TRC-03»). TRC-03 entrega cuatro matrices, una por cliente y cada una en el espacio de su cliente, y una skill de método sin datos de clientes (Biblia 4.2). Las copias de `repositorio-caso/fase-0/` llevan las marcas «Propuesta» y «POR DEFINIR» del laboratorio: se leen como dice «Cómo leer las matrices de requisitos aprobadas en la fase 0» (Biblia 4.2) y no se dan al estudiante sin esa nota | Integradora del sector, 2026-11-24 (LOG-TRC-03, revisión independiente de la entrada de cierre, H9) | Abierto |
 | RC-P3 | LOG-TCT-01, LOG-CED-04, LOG-CAR-02 y LOG-COM-03 | Van después de TRC-05 o dependen de su entregable (Biblia 6.2). La copia de la matriz de riesgos de seguridad del corredor en `repositorio-caso/fase-0/` lleva las marcas «[Propuesta]» y «[POR DEFINIR]» del laboratorio, preguntas abiertas y controles en «Brecha»: se lee como dice «Cómo leer la matriz de riesgos de seguridad aprobada en la fase 0» (Biblia 4.2) y no se da al estudiante sin esa nota | Integradora del sector, 2026-12-10 (LOG-TRC-05, revisión independiente de la entrada de cierre, H15) | Abierto |
 | RC-P4 | La próxima entrada al registro de cambios | Corregir las 12 h de LOG-TRC-05 en `03_rutas_por_rol.md` y en el inventario (15 h 14 min). Son las horas de las nueve rutas que incluyen LOG-TRC-05: las 4, 5, 6, 8, 10, 12, 14, 15 y 26 de la sección 3 del inventario. Queda fuera de la 9.19 («Lo que no entra»: «el recálculo de las horas de las rutas que incluyen LOG-TRC-05») | Integradora del sector, 2026-12-10 (LOG-TRC-05, ficha de producción, P-E2-263) | Abierto |
+| RC-P5 | Etapa 0 de LOG-TCT-03, LOG-UMI-02 y LOG-ADM-01 | Qué meses del año de pedidos, tiempos por eslabón y novedades del corredor (Biblia 4.3) usa cada curso. No consta: la entrada de la sección 9.22 no lo fija. Los doce meses son parte del expediente de referencia; marzo, junio y septiembre son, además, los de las actividades de LOG-TRC-04 | Integradora del sector, 2026-12-11 (LOG-TRC-04, ficha de producción, P-E2-33) | Abierto |
+| RC-P6 | Etapa 0 de LOG-TRC-02 | La definición interna unificada del OTIF del corredor (Biblia 8, «OTIF del corredor»; DD-19). La fila de la Biblia 4.3 que agrega la sección 9.22 escribe la regla de OTIF de la base de LOG-TRC-04; LOG-TRC-02 la confirma o la cambia por el registro de cambios | Integradora del sector, 2026-12-11 (LOG-TRC-04, ficha de producción, P-E2-49) | Abierto |
+| RC-P7 | La próxima entrada al registro de cambios | Corregir las 12 h de LOG-TRC-04 en `03_rutas_por_rol.md` y en la sección 3 del inventario (12 h 54 min). Son las horas de las quince rutas que incluyen LOG-TRC-04: las 2, 4, 5, 6, 7, 9, 11, 12, 14, 15, 16, 18, 21, 23 y 25 de la sección 3 del inventario. Conviene hacerlo junto con RC-P4, porque seis de ellas (4, 5, 6, 12, 14 y 15) son también de LOG-TRC-05. Queda fuera de la 9.23 («Lo que no entra») | Integradora del sector, 2026-12-18 (LOG-TRC-04, ficha de producción, P-E0-11 y P-E2-642) | Abierto |
 
 ## 9. Entradas aceptadas
 
@@ -733,3 +736,57 @@ Lo que no entra (sección 6 de la entrada): el tercer CEDI, su ciudad y sus barr
 | Todos los archivos que cambian | Se escriben con fin de línea LF, como están hoy |
 
 Lo que no entra (sección 6 de la entrada): ZZ, SL999, TAL999 y la comprobación de ZZZU como código de propietario (PEND-9, abierto); el prefijo del AWB (PEND-8); los rangos de la regla común, la identificación tributaria y la licencia de conducción con 999; prefijos nuevos; RC-P4. No se consultaron placas en el RUNT, registros de contenedores, sellos ni transportistas, ni el proceso de expedición de remesas del RNDC.
+
+### 9.22 Entrada de LOG-TRC-04 (etapa 2, unidad 1) · Año de pedidos del corredor: tramos que faltan y hechos que fija la base
+
+| Campo | Valor |
+| --- | --- |
+| Estado | Aceptada y aplicada el 2026-12-11 |
+| Fecha de aceptación | 2026-12-11 |
+| La acepta | Carolina Barraza, integradora del sector |
+| Curso que la propone | LOG-TRC-04 |
+| Entrada | `LOG-TRC-04/diseno-instruccional/REGISTRO-CAMBIOS_entrada_LOG-TRC-04_base-del-ano_borrador.md` (propuesta el 2026-12-10, etapa 2, unidad 1; versión 5, corregida con las dos revisiones independientes, con el agregado de la aceptación: «y no se muestra a ningún cliente») |
+| Material que describe | La base versión 4. Clases B, en `LOG-TRC-04/LAB_LOG-TRC-04/3_material-compartido/`: `pedidos.csv` (SHA-256 56ee4c750945bf50f6af2cf899fb2ab956bf5fa9820319c4c7affec94b1520d7), `tiempos_por_eslabon.csv` (5d690e8435f0160b301b6fc1c8d1ebf1e4dd3c0b473e3ed9063261a6c18bacd2) y `novedades.csv` (c28da79bb9f73adb500c4410230f20911915e30cb4368b2c24d21d218d1bd9d1). Meses reservados, en `LOG-TRC-04/meses-reservados/`: `pedidos_meses-reservados.csv` (0518e71e8f0c9029c7856186a311a39cfbd2480fb553f0571932abe48d1415a5), `tiempos_por_eslabon_meses-reservados.csv` (ea03632e0d826d50c9be5d36392d7eff4ea0cc2abe0377bb22bbba25c9cacd2d) y `novedades_meses-reservados.csv` (a8ba752e37666542069612f9d9c88b5e61b97de3a9716c19b9525296e69a719d). La causa real de cada pedido no está en el material, no entra al sector ni a ninguna herramienta de IA |
+| Revisiones independientes | Dos, en AUDITOR · Logística, cada una en una conversación nueva con esfuerzo alto. La primera, el 2026-12-10: «No aceptar todavía», con un alto, doce medios y el resto bajos. La segunda, el 2026-12-11, acotada a comprobar las correcciones de la primera: «no confirmado», con todos los hallazgos de la primera corregidos, las cifras de los nueve meses recalculadas iguales, cuatro hallazgos bajos de registro y una nota de redondeo (`LOG-TRC-04/diseno-instruccional/AUD-RC_9-22_respuesta.md` y `…_respuesta-2.md`). Las correcciones de la segunda y el cambio de redondeo las revisó la integradora, sin tercera revisión. Antes, el agente revisor-coherencia-caso, que no es una revisión de AUDITOR |
+| Cierra | Ningún pendiente de la Biblia, sección 9. Fija lo que la 9.20 dejó fuera (el tramo de exportación y desde qué CEDI se exporta) y dos filas de la ficha de producción de LOG-TRC-04, sección 10.5: el año de pedidos como material compartido, con su ruta y su forma de citar, y el supuesto de clasificación de la base |
+| Decisiones de la integradora | Decisiones de la ficha de producción de LOG-TRC-04: P-E0-3, corregida por P-E0-15 (supuesto de clasificación) · P-E0-10 · TRC04-DD-10 · TRC04-DD-17 a TRC04-DD-21 · P-E2-5 a P-E2-8 · P-E2-12 a P-E2-14 · P-E2-16 a P-E2-18 · P-E2-20 (meses reservados) · P-E2-24 · P-E2-26 (control 1) · P-E2-28 (solo lo que se puede recalcular) · P-E2-29 a P-E2-38 · P-E2-48 (correcciones de la segunda revisión y redondeo) · P-E2-49 (regla de OTIF y RC-P6) · P-E2-50 (aceptación) |
+| Archivos que cambian | `10_biblia_caso_Logística.md` · `00_REGISTRO_CAMBIOS.md` |
+
+| Archivo y sección | Qué cambia |
+| --- | --- |
+| Biblia, cabecera | La fila «Cambios integrados» suma esta entrada |
+| Biblia, «Forma de citar» | Suma «LOG-TRC-04: P-Ee-n», decisiones de la ficha de producción de LOG-TRC-04, y la ruta de «LOG-TRC-04: año de pedidos del corredor (material compartido)» y de sus meses reservados |
+| Biblia, 4.3, fila nueva «Año de pedidos, tiempos por eslabón y novedades del corredor» | El material compartido de LOG-TRC-04: sus tres archivos y sus columnas, las etiquetas de los clientes frente a las del registro de incidentes, los recorridos y los hechos que fija, cada uno con la regla para recalcularlo sobre los archivos. La regla de OTIF es la de la base de LOG-TRC-04, y la confirma o la cambia LOG-TRC-02 (RC-P6). Lleva el supuesto de clasificación mientras G11 siga abierta |
+| Biblia, 7.4, fila «Tramos» | Suma los tramos CEDI 1 – Puerto Almareda y Origen del concentrado – Puerto Almareda; el nombre y el lugar del origen no constan |
+| Registro, 8 | RC-P5 (qué meses usan LOG-TCT-03, LOG-UMI-02 y LOG-ADM-01) y RC-P6 (la definición interna unificada del OTIF del corredor, para la etapa 0 de LOG-TRC-02) |
+| Todos los archivos que cambian | Se escriben con fin de línea LF, como están hoy |
+
+Lo que no entra (sección 5 de la entrada): qué parte de los atrasos y faltantes nace en cada eslabón, que fija el registro firmado del laboratorio; el nombre y el lugar del origen del concentrado, las plantas de Cordillera y de Vitalia y los países de destino; dónde está la aduana; un código para los tenderos; el tercer CEDI (PEND-12); montos, tarifas y costos (PEND-10); las distancias y los tiempos de viaje como hechos del caso; la hora de entrega de Vitalia; el acompañamiento de seguridad; la hora de cierre de cada buque; los demás eventos del registro de incidentes que tocan pedidos y RI-22; la función del agente de servicio al cliente; qué meses usan LOG-TCT-03, LOG-UMI-02 y LOG-ADM-01 (RC-P5). Tampoco hace RC-P4, que sigue abierto.
+
+### 9.23 Entrada de LOG-TRC-04 (etapa 6) · Horas del curso y actividad final en dos partes
+
+| Campo | Valor |
+| --- | --- |
+| Estado | Aceptada y aplicada el 2026-12-18 |
+| Fecha de aceptación | 2026-12-18 |
+| La acepta | Carolina Barraza, integradora del sector |
+| Curso que la propone | LOG-TRC-04 |
+| Entrada | `LOG-TRC-04/diseno-instruccional/REGISTRO-CAMBIOS_entrada_LOG-TRC-04_horas_borrador.md` (pedida el 2026-12-17, etapa 4, con la 9.19 como modelo; versión 5, corregida con las dos revisiones independientes y con la aprobación de dirección pedagógica). Las dos preguntas de su sección 4 las respondió la integradora al aceptarla: los 774 min se corrigen con una entrada nueva si la prueba humana los cambia, y la entrada se aplica sola, ahora |
+| Material que describe | La división de la actividad final en A3.1 (75 min, 18 puntos; desviación de «ninguna pieza supera 60 min», P-E2-672 y P-E2-678) y A3.2 (50 min, 12 puntos; P-E2-684 y P-E2-730), y las duraciones de C3.2A (20 min) y C3.2B (70 min) (P-E2-709 y P-E2-731). El curso pasa de 709 a 774 min (12 h 54 min): 170 de clases A, 370 de clases B, 225 de actividades y 9 de videos. Dirección pedagógica (Amparo) aprobó los 774 min el 2026-12-17, por chat (P-E2-775) |
+| Revisiones independientes | Dos, en AUDITOR · Logística, cada una en una conversación nueva con esfuerzo alto, el 2026-12-17. La primera: «aceptar con correcciones», sin altos, con 4 medios, 8 bajos y 3 sin severidad. La segunda, acotada a comprobar las correcciones: «aceptar con correcciones», con 2 medios y 3 bajos nuevos (`LOG-TRC-04/diseno-instruccional/AUD-RC_9-23_respuesta.md` y `…_respuesta-2.md`). Las correcciones de las dos las hizo quien dirige y las revisó la integradora, sin tercera revisión |
+| Cierra | Ningún pendiente anterior. Abre RC-P7 (sección 8) |
+| Decisiones de la integradora | Decisiones de la ficha de producción de LOG-TRC-04: P-E0-11 · P-E1-4 (los 709 min que cambia) · P-E2-289 · P-E2-642 (la actividad final en dos partes y esta entrada) · P-E2-672 y P-E2-678 (A3.1 en 75 min) · P-E2-684 y P-E2-730 (A3.2 en 50 min; el curso en 774) · P-E2-693, P-E2-694, P-E2-697 y P-E2-698 (aceptaciones anteriores de dirección pedagógica) · P-E2-709 y P-E2-731 (C3.2A en 20 min y C3.2B en 70) · P-E2-712 · P-E2-724 · P-E2-736 · P-E2-742 · P-E2-743 a P-E2-749 (las dos revisiones y las versiones 3 y 4) · P-E2-775 (dirección pedagógica aprobó los 774 min) · P-E2-776 (versión 5) · P-E2-806 (aceptación y aplicación, con las respuestas a la sección 4) |
+| Archivos que cambian | `fichas/LOG-TRC-04.md` · `04_fichas_cursos.md` · `INVENTARIO-Logística.md` · `00_REGISTRO_CAMBIOS.md` |
+
+| Archivo y sección | Qué cambia |
+| --- | --- |
+| `fichas/LOG-TRC-04.md`, línea 19, y `04_fichas_cursos.md`, línea 126, «Diseño instruccional» | «12 h en 3 semanas, en 6 clases de 2 horas, con coordinadores…» pasa a «12 h 54 min (774 min) en 3 semanas, en 6 clases de 1 hora y media, con sus actividades y 9 min de videos, con coordinadores…». El resto de la línea no cambia |
+| `fichas/LOG-TRC-04.md`, línea 31, y `04_fichas_cursos.md`, línea 138, columna «Actividad» de la clase 3.2 | «**El análisis de su área.** El estudiante presenta su análisis.» pasa a «**El análisis de su área, en dos actividades.** En la primera, el estudiante formula su pregunta, prepara la base, calcula el OTIF y construye el Pareto con su escala. En la segunda, redacta tres conclusiones, las propone a quien decide y mide su tiempo.» La evidencia no cambia |
+| `INVENTARIO-Logística.md`, sección 4, fila de LOG-TRC-04, «Horas» | «12 h (6 clases de 2 h en 3 semanas)» pasa a «12 h 54 min (774 min: 3 unidades en 3 semanas)» |
+| `INVENTARIO-Logística.md`, sección 4, párrafo «Comprobaciones de estructura» | Suma la excepción de LOG-TRC-04: sus 774 min no salen de multiplicar clases por horas |
+| Registro, 8 | RC-P7 (las horas de las quince rutas que incluyen LOG-TRC-04) |
+| Todos los archivos que cambian | Se escriben con fin de línea LF, como están hoy |
+
+Ninguna línea se suma ni se quita en las fichas: `04_fichas_cursos.md` sigue con 1630 líneas y la tabla de ubicación del inventario no cambia. La Biblia no cambia.
+
+Lo que no entra (sección 3 de la entrada): las otras divergencias con la ficha comercial (1 y 3 a 12 de la ficha de producción de LOG-TRC-04), entre ellas «tres acciones aprobadas» y la actividad por clase, que entran al publicar; el recálculo de las horas de las rutas (RC-P7); RC-P4, que sigue abierto. Si la prueba humana cambia los minutos de A3.1 o A3.2, los 774 min se corrigen con una entrada nueva.

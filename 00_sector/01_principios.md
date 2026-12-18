@@ -125,7 +125,7 @@ Cinco cursos de base cuyos proyectos son la fase 0 de todas las rutas. Para oper
 | LOG-TRC-01 | IA generativa en logística y comercio exterior: uso seguro y datos de clientes | Todas | Política de uso de IA de TransAndes: datos de clientes y de carga, y decisiones siempre humanas | Proyectos | Documentos de clientes fuera de herramientas aprobadas: meta cero |
 | LOG-TRC-02 | Productividad con Claude en Excel, PowerPoint y correo | Dirección, líderes, equipos | Reporte semanal del área generado desde sus propios datos | Claude en Excel, Claude en PowerPoint | Reporte semanal: −60% a −80% |
 | LOG-TRC-03 | Procedimientos y requisitos de clientes como documentación viva | Todas | Procedimientos del corredor y matriz de requisitos por cliente | Docs, skills | Errores por requisito incumplido: −50% |
-| LOG-TRC-04 | Análisis de datos logísticos para no analistas | Líderes, equipos | Análisis de un año de pedidos, tiempos y novedades del corredor | Claude en Excel | Análisis de datos: −50% a −70% |
+| LOG-TRC-04 | Análisis de datos logísticos para no analistas | Líderes, equipos | Análisis de un año de pedidos, tiempos y novedades del corredor | Proyectos | Análisis de datos: −50% a −70% |
 | LOG-TRC-05 | Gestión de riesgos en la cadena de suministro (BASC y OEA) | Líderes, aliado técnico | Matriz de riesgos de seguridad del corredor | Docs | Actualizar la matriz: −50% |
 
 ## Cursos por departamento y rol

@@ -238,32 +238,32 @@ Fuente: `03_rutas_por_rol`. La columna «Coincide con `01`» compara la secuenci
 
 | # | Ola o grupo | Rol | Macroproyecto | Secuencia de cursos (fase 0 → fases 1 a n) | Horas | Línea en `03` | Coincide con `01` |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Ola 1 · Dirección | Gerente general | Programa aprobado con nuevos servicios | TRC-01, TRC-02 ; DIR-01 → DIR-02 → DIR-04 | 62 h | 7 | Sí |
-| 2 | Ola 1 · Dirección | Gerente de operaciones | Corredor visible y medido | TRC-01, TRC-02, TRC-04 ; DIR-03 → TCT-01 → TCT-03 | 78 h | 26 | Sí |
-| 3 | Ola 1 · Dirección | Gerente financiero | Costo y margen por cliente conocidos | TRC-01, TRC-02 ; DIR-02 → ADM-01 → COM-02 | 58 h | 45 | Sí |
-| 4 | Ola 2 · Líderes de operación, comercio exterior y negocio | Jefe de torre de control | Cada excepción detectada y comunicada a tiempo | TRC-01 a 05 ; TCT-01 → TCT-02 → TCT-03 | 102 h | 66 | Sí |
-| 5 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente de CEDI | CEDI productivo y exacto | TRC-01 a 05 ; CED-01 → CED-02 → CED-03 | 98 h | 85 | Sí |
-| 6 | Ola 2 · Líderes de operación, comercio exterior y negocio | Jefe de transporte | Flota rentable y disponible | TRC-01 a 05 ; TRA-01 → TRA-02 → TRA-03 | 102 h | 104 | Sí |
-| 7 | Ola 2 · Líderes de operación, comercio exterior y negocio | Coordinador de última milla | Entregas a tenderos sin novedades | TRC-01, TRC-02, TRC-04 ; UMI-01 → UMI-02 → UMI-03 | 66 h | 123 | Sí |
-| 8 | Ola 2 · Líderes de operación, comercio exterior y negocio | Director de aduanas | Aduana ágil y cumplida | TRC-01, TRC-03, TRC-05 ; ADU-04 → ADU-01 → ADU-02 | 74 h | 142 | Sí |
-| 9 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente de carga internacional | Exportaciones de Cordillera coordinadas puerta a puerta | TRC-01, TRC-02, TRC-04 ; CAR-01 → CAR-02 → CAR-03 | 66 h | 161 | Sí |
-| 10 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente de zona franca | Zona franca con inventario conciliado y servicios nuevos | TRC-01, TRC-03, TRC-05 ; ZFR-01 → ZFR-02 → ZFR-03 | 66 h | 180 | Sí |
-| 11 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente comercial | Cuentas rentables y nuevos clientes | TRC-01, TRC-02, TRC-04 ; COM-01 → COM-02 → COM-04 | 70 h | 199 | Sí |
-| 12 | Ola 2 · Líderes de operación, comercio exterior y negocio | Coordinador HSEQ | Operación segura, certificada y con cadena de frío | TRC-01 a 05 ; HSQ-03 → HSQ-01 → HSQ-02 | 94 h | 218 | Sí |
-| 13 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gestión humana y formación | Operarios y conductores preparados | TRC-01, TRC-02, TRC-03 ; ADM-03 → ADM-04 | 54 h | 237 | Sí |
-| 14 | Aliados técnicos | Arquitecto, integrador EDI y APIs | Clientes y sistemas conectados de forma segura | TRC-01 a 05 ; TIC-04 → TIC-01 → TIC-02 | 110 h | 257 | Sí |
-| 15 | Aliados técnicos | Analista de datos | Datos del corredor en un solo modelo | TRC-01 a 05 ; TIC-03 → TCT-03 | 86 h | 276 | Sí |
-| 16 | Ola 3 · Equipos | Jefe de bodega, analista de inventarios | Inventario exacto y picking productivo | TRC-01, TRC-03, TRC-04 ; CED-03 → CED-02 | 58 h | 296 | Sí |
-| 17 | Ola 3 · Equipos | Operario de bodega | Trabajo con los requisitos de cada cliente a la mano | TRC-01, TRC-03 ; CED-04 | 30 h | 314 | Sí |
-| 18 | Ola 3 · Equipos | Planeador de rutas, coordinador de flota | Rutas consolidadas y transportadores medidos | TRC-01, TRC-02, TRC-04 ; TRA-01 → TRA-02 | 62 h | 331 | Sí |
-| 19 | Ola 3 · Equipos | Conductor | Viajes documentados y conducción segura | TRC-01, TRC-03 ; TRA-04 → HSQ-01 | 42 h | 349 | Sí |
-| 20 | Ola 3 · Equipos | Auxiliar de entregas | Entregas probadas y devoluciones ordenadas | TRC-01, TRC-03 ; UMI-02 → UMI-03 | 38 h | 367 | Sí |
-| 21 | Ola 3 · Equipos | Analista de monitoreo | Alertas atendidas y clientes informados | TRC-01, TRC-03, TRC-04 ; TCT-01 → TCT-02 | 66 h | 385 | Sí |
-| 22 | Ola 3 · Equipos | Especialista en clasificación, auxiliar de aduanas | Expedientes aduaneros completos y bien clasificados | TRC-01, TRC-03 ; ADU-01 → ADU-02 → ADU-03 | 62 h | 403 | Sí |
-| 23 | Ola 3 · Equipos | Pricing, coordinador de operaciones internacionales | Embarques cotizados y seguidos | TRC-01, TRC-02, TRC-04 ; CAR-01 → CAR-02 | 58 h | 422 | Sí |
-| 24 | Ola 3 · Equipos | Servicio al cliente, KAM | Clientes atendidos al instante y cuentas que crecen | TRC-01, TRC-02 ; COM-03 → COM-04 | 50 h | 440 | Sí |
-| 25 | Ola 3 · Equipos | Analista financiero, facturación | Del costo a la factura sin diferencias | TRC-01, TRC-02, TRC-04 ; ADM-01 → ADM-02 | 58 h | 458 | Sí |
-| 26 | Ola 3 · Equipos | Líder de seguridad vial | Seguridad vial basada en datos | TRC-01, TRC-05 ; HSQ-01 → TRA-03 | 50 h | 476 | Sí |
+| 1 | Ola 1 · Dirección | Gerente general | Programa aprobado con nuevos servicios | TRC-01, TRC-02 ; DIR-01 → DIR-02 → DIR-04 | 61 h 48 min | 7 | Sí |
+| 2 | Ola 1 · Dirección | Gerente de operaciones | Corredor visible y medido | TRC-01, TRC-02, TRC-04 ; DIR-03 → TCT-01 → TCT-03 | 78 h 42 min | 26 | Sí |
+| 3 | Ola 1 · Dirección | Gerente financiero | Costo y margen por cliente conocidos | TRC-01, TRC-02 ; DIR-02 → ADM-01 → COM-02 | 57 h 48 min | 45 | Sí |
+| 4 | Ola 2 · Líderes de operación, comercio exterior y negocio | Jefe de torre de control | Cada excepción detectada y comunicada a tiempo | TRC-01 a 05 ; TCT-01 → TCT-02 → TCT-03 | 113 h 43 min | 66 | Sí |
+| 5 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente de CEDI | CEDI productivo y exacto | TRC-01 a 05 ; CED-01 → CED-02 → CED-03 | 109 h 43 min | 85 | Sí |
+| 6 | Ola 2 · Líderes de operación, comercio exterior y negocio | Jefe de transporte | Flota rentable y disponible | TRC-01 a 05 ; TRA-01 → TRA-02 → TRA-03 | 113 h 43 min | 104 | Sí |
+| 7 | Ola 2 · Líderes de operación, comercio exterior y negocio | Coordinador de última milla | Entregas a tenderos sin novedades | TRC-01, TRC-02, TRC-04 ; UMI-01 → UMI-02 → UMI-03 | 66 h 42 min | 123 | Sí |
+| 8 | Ola 2 · Líderes de operación, comercio exterior y negocio | Director de aduanas | Aduana ágil y cumplida | TRC-01, TRC-03, TRC-05 ; ADU-04 → ADU-01 → ADU-02 | 84 h 49 min | 142 | Sí |
+| 9 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente de carga internacional | Exportaciones de Cordillera coordinadas puerta a puerta | TRC-01, TRC-02, TRC-04 ; CAR-01 → CAR-02 → CAR-03 | 66 h 42 min | 161 | Sí |
+| 10 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente de zona franca | Zona franca con inventario conciliado y servicios nuevos | TRC-01, TRC-03, TRC-05 ; ZFR-01 → ZFR-02 → ZFR-03 | 76 h 49 min | 180 | Sí |
+| 11 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gerente comercial | Cuentas rentables y nuevos clientes | TRC-01, TRC-02, TRC-04 ; COM-01 → COM-02 → COM-04 | 70 h 42 min | 199 | Sí |
+| 12 | Ola 2 · Líderes de operación, comercio exterior y negocio | Coordinador HSEQ | Operación segura, certificada y con cadena de frío | TRC-01 a 05 ; HSQ-03 → HSQ-01 → HSQ-02 | 105 h 43 min | 218 | Sí |
+| 13 | Ola 2 · Líderes de operación, comercio exterior y negocio | Gestión humana y formación | Operarios y conductores preparados | TRC-01, TRC-02, TRC-03 ; ADM-03 → ADM-04 | 61 h 35 min | 237 | Sí |
+| 14 | Aliados técnicos | Arquitecto, integrador EDI y APIs | Clientes y sistemas conectados de forma segura | TRC-01 a 05 ; TIC-04 → TIC-01 → TIC-02 | 121 h 43 min | 257 | Sí |
+| 15 | Aliados técnicos | Analista de datos | Datos del corredor en un solo modelo | TRC-01 a 05 ; TIC-03 → TCT-03 | 97 h 43 min | 276 | Sí |
+| 16 | Ola 3 · Equipos | Jefe de bodega, analista de inventarios | Inventario exacto y picking productivo | TRC-01, TRC-03, TRC-04 ; CED-03 → CED-02 | 66 h 29 min | 296 | Sí |
+| 17 | Ola 3 · Equipos | Operario de bodega | Trabajo con los requisitos de cada cliente a la mano | TRC-01, TRC-03 ; CED-04 | 37 h 35 min | 314 | Sí |
+| 18 | Ola 3 · Equipos | Planeador de rutas, coordinador de flota | Rutas consolidadas y transportadores medidos | TRC-01, TRC-02, TRC-04 ; TRA-01 → TRA-02 | 62 h 42 min | 331 | Sí |
+| 19 | Ola 3 · Equipos | Conductor | Viajes documentados y conducción segura | TRC-01, TRC-03 ; TRA-04 → HSQ-01 | 49 h 35 min | 349 | Sí |
+| 20 | Ola 3 · Equipos | Auxiliar de entregas | Entregas probadas y devoluciones ordenadas | TRC-01, TRC-03 ; UMI-02 → UMI-03 | 45 h 35 min | 367 | Sí |
+| 21 | Ola 3 · Equipos | Analista de monitoreo | Alertas atendidas y clientes informados | TRC-01, TRC-03, TRC-04 ; TCT-01 → TCT-02 | 74 h 29 min | 385 | Sí |
+| 22 | Ola 3 · Equipos | Especialista en clasificación, auxiliar de aduanas | Expedientes aduaneros completos y bien clasificados | TRC-01, TRC-03 ; ADU-01 → ADU-02 → ADU-03 | 69 h 35 min | 403 | Sí |
+| 23 | Ola 3 · Equipos | Pricing, coordinador de operaciones internacionales | Embarques cotizados y seguidos | TRC-01, TRC-02, TRC-04 ; CAR-01 → CAR-02 | 58 h 42 min | 422 | Sí |
+| 24 | Ola 3 · Equipos | Servicio al cliente, KAM | Clientes atendidos al instante y cuentas que crecen | TRC-01, TRC-02 ; COM-03 → COM-04 | 49 h 48 min | 440 | Sí |
+| 25 | Ola 3 · Equipos | Analista financiero, facturación | Del costo a la factura sin diferencias | TRC-01, TRC-02, TRC-04 ; ADM-01 → ADM-02 | 58 h 42 min | 458 | Sí |
+| 26 | Ola 3 · Equipos | Líder de seguridad vial | Seguridad vial basada en datos | TRC-01, TRC-05 ; HSQ-01 → TRA-03 | 53 h 02 min | 476 | Sí |
 
 ## 4. Fichas de cursos
 
@@ -282,7 +282,7 @@ Cómo leer las columnas:
 | LOG-TRC-01 | IA generativa en logística y comercio exterior: uso seguro y datos de clientes | Unas 10 h (588 min: módulo de inicio y 2 unidades en 2 semanas) | «Participan todos los roles antes de su primera fase del programa.» (Diseño instruccional) | «Política de uso de IA de TransAndes Logística, aprobada por el gerente de operaciones …» · Evidencia: «un paquete de aprobación (constancia de envío a quien aprueba en su empresa, o de revisión de su jefe, y respuestas a las preguntas de un comité simulado); la aprobación del gerente de operaciones es la del caso.» | Ninguno | Ninguno |
 | LOG-TRC-02 | Productividad con Claude en Excel, PowerPoint y correo | 12 h (6 clases de 2 h en 3 semanas) | No consta | «Reporte semanal del corredor de TransAndes …» · Evidencia: «tres reportes semanales desde datos reales.» | TRC-01: «Se usan según la política de TRC-01.» (Herramientas y métodos) | Ninguno de los seis. Sin subcampo «Regla del curso» |
 | LOG-TRC-03 | Procedimientos y requisitos de clientes como documentación viva | 19 h 47 min (1.187 min: presentación y 3 unidades en 3 semanas) | «En el curso, en la fase 0 del caso» (Resultado) | «Procedimientos del corredor de TransAndes revisados sin quitar controles …» · Evidencia por nivel: «la matriz completa y verificada de un cliente, la skill publicada y probada, y el plan de los otros cuatro» (matriz) y «la propuesta de cambio del procedimiento de su puesto, la verificación de requisitos y la prueba de la skill» (consulta) | Ninguno | Ninguno de los seis. Sin subcampo «Regla del curso» |
-| LOG-TRC-04 | Análisis de datos logísticos para no analistas | 12 h 54 min (774 min: 3 unidades en 3 semanas) | No consta | «Análisis de un año de pedidos, tiempos y novedades del corredor de TransAndes …» · Evidencia: «análisis presentado con tres acciones aprobadas.» | Ninguno | Ninguno de los seis. Sin subcampo «Regla del curso» |
+| LOG-TRC-04 | Análisis de datos logísticos para no analistas | 12 h 54 min (774 min: 3 unidades en 3 semanas) | No consta | «Análisis de un año de pedidos, tiempos y novedades del corredor de TransAndes …» · Evidencia: «el análisis de un mes de su área y tres acciones propuestas a quien decide, con constancia de envío o la revisión de su jefe.» | Ninguno | Ninguno de los seis. Sin subcampo «Regla del curso» |
 | LOG-TRC-05 | Gestión de riesgos en la cadena de suministro (BASC y OEA) | 15 h 14 min (914 min: 3 unidades en 3 semanas), más la subida de archivos | No consta | «Matriz de riesgos de seguridad del corredor de TransAndes …» · Evidencia: «la matriz, calificada por un docente de Edutin Academy; en el caso, la aprueba el coordinador HSEQ.» | Ninguno | Ninguno |
 | LOG-DIR-01 | Estrategia de transformación digital e IA en logística | 12 h (6 clases de 2 h en 3 semanas) | No consta | «Hoja de ruta del Programa Corredor Pacífico, aprobada por la junta …» · Evidencia: «hoja de ruta aprobada por la junta.» | Ninguno | Ninguno de los seis. Sin subcampo «Regla del curso» |
 | LOG-DIR-02 | Caso de negocio de la IA en operaciones logísticas | 12 h (6 clases de 2 h en 3 semanas) | No consta | «Caso de negocio del piloto del Corredor Pacífico, aprobado por el comité financiero …» · Evidencia: «caso aprobado por el comité financiero.» | Ninguno | Ninguno de los seis. Sin subcampo «Regla del curso» |
@@ -328,7 +328,7 @@ Cómo leer las columnas:
 | LOG-TIC-03 | Analítica logística y tableros | 16 h (8 clases de 2 h en 4 semanas) | No consta | «Modelo de datos del corredor de TransAndes …» · Evidencia: «modelo y tableros en uso por el comité.» | TCT-03: «las definiciones de OTIF de TCT-03» (Herramientas y métodos, Fuentes); vuelve en las clases 1.2 y 2.1 (procedimiento) | Ninguno |
 | LOG-TIC-04 | Ciberseguridad y protección de datos de carga | 12 h (6 clases de 2 h en 3 semanas) | No consta | «Evaluación de riesgos y controles sobre los datos de clientes y de carga de TransAndes …» · Evidencia: «evaluación aprobada por la gerencia.» | TRC-05 y DIR-03: «Matriz de TRC-05 y marco de DIR-03.» (Herramientas y métodos); DIR-03: «según DIR-03» (clase 3.1, procedimiento) · TIC-01: «las credenciales de las integraciones con los clientes de TIC-01» (clase 1.1, procedimiento) | Ninguno |
 
-Comprobaciones de estructura hechas sobre las 48 fichas, sin hallazgos: el número de filas de la tabla «Estructura del curso» es igual al número de clases del «Diseño instruccional»; clases por horas por clase da las horas declaradas; las unidades de «Objetivos de estudio» son las mismas y en el mismo orden que las de la tabla; ninguna celda de lectura, procedimiento o actividad está vacía; y cada tabla cierra con «Evidencia final». Excepción desde la 9.19 del registro de cambios (2026-12-10): la ficha de LOG-TRC-05 dice 12 clases y su tabla tiene 6 filas; sus 914 min no salen de multiplicar clases por horas, y su tabla no cierra con «Evidencia final»; tres celdas de actividad (clases 1.1, 2.1 y 3.1) tienen «—», sin actividad. Excepción desde la 9.23 (2026-12-18): los 774 min de LOG-TRC-04 no salen de multiplicar clases por horas. Los títulos de las 48 fichas son idénticos a los de las tablas de cursos de `01_principios`.
+Comprobaciones de estructura hechas sobre las 48 fichas, sin hallazgos: el número de filas de la tabla «Estructura del curso» es igual al número de clases del «Diseño instruccional»; clases por horas por clase da las horas declaradas; las unidades de «Objetivos de estudio» son las mismas y en el mismo orden que las de la tabla; ninguna celda de lectura, procedimiento o actividad está vacía; y cada tabla cierra con «Evidencia final». Excepción desde la 9.19 del registro de cambios (2026-12-10): la ficha de LOG-TRC-05 dice 12 clases y su tabla tiene 6 filas; sus 914 min no salen de multiplicar clases por horas, y su tabla no cierra con «Evidencia final»; tres celdas de actividad (clases 1.1, 2.1 y 3.1) tienen «—», sin actividad. Excepción desde la 9.23 (2026-12-18): los 774 min de LOG-TRC-04 no salen de multiplicar clases por horas; tres celdas de actividad (clases 1.1, 2.1 y 3.1) tienen «—», sin actividad: en el orden de publicación, A1.1 sigue a la clase 1.2, A2.1 a la 2.2, y A3.1 y A3.2 a la 3.2. Los títulos de las 48 fichas son idénticos a los de las tablas de cursos de `01_principios`.
 
 ## 5. Comprobaciones (sin corregir nada)
 
@@ -338,7 +338,7 @@ Comprobaciones de estructura hechas sobre las 48 fichas, sin hallazgos: el núme
 | Fichas que no aparecen en ninguna ruta | La misma comparación en sentido inverso | Ninguna: los 48 cursos aparecen en al menos una ruta |
 | Insumos citados en una ficha que no corresponden a ningún curso | Se buscaron en las 48 fichas todos los códigos con la forma XXX-00 o LOG-XXX-00 y se compararon con los 48 códigos | Ninguno: las 87 menciones remiten a cursos con ficha. No se buscaron menciones sin código (por ejemplo, «la torre de control» sin decir TCT-01) |
 
-Cruces adicionales, también sin hallazgos: las 26 secuencias de `03` son iguales a las de `01`; las horas de cada ruta en `03` son iguales a la suma de las horas de sus fichas; los 48 títulos coinciden entre `01` y `04`; la tabla de fases de `02` asigna cada uno de los 43 cursos de rol a una sola fase y no deja ninguno fuera.
+Cruces adicionales, también sin hallazgos: las 26 secuencias de `03` son iguales a las de `01`; las horas de cada ruta en `03` son iguales a la suma de las horas de sus fichas (recalculadas en la entrada 9.25 con las de la sección 4); los 48 títulos coinciden entre `01` y `04`; la tabla de fases de `02` asigna cada uno de los 43 cursos de rol a una sola fase y no deja ninguno fuera.
 
 ## 6. Propuesta de separación de fichas
 

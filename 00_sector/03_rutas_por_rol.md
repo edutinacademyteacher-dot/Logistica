@@ -13,7 +13,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** un programa que protege las cuentas actuales con mejor servicio y abre líneas de negocio de mayor margen.
 
-**Duración total:** 60 h.
+**Duración total:** 61 h 48 min.
 
 **Proyecto ampliado.** Conduce el Programa Corredor Pacífico de la hoja de ruta a los nuevos servicios: aprueba el piloto con su caso de negocio y lanza servicios de logística farmacéutica y de exportación que protegen las cuentas actuales.
 
@@ -32,7 +32,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** el corredor completo visible en un tablero, con el nivel de servicio de cada cliente medido y explicado.
 
-**Duración total:** 76 h.
+**Duración total:** 78 h 42 min.
 
 **Proyecto ampliado.** Hace el corredor visible y medido: gobierno de datos de clientes, torre de control con alertas de excepción y tablero OTIF por cliente y eslabón.
 
@@ -51,7 +51,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** cada cliente con su costo real y una tarifa que asegura margen.
 
-**Duración total:** 56 h.
+**Duración total:** 57 h 48 min.
 
 **Proyecto ampliado.** Da a conocer el costo y el margen de cada cliente: caso de negocio del piloto, costeo por actividades y matriz de tarifas con clientes no rentables identificados.
 
@@ -72,7 +72,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** el cliente se entera de un problema por TransAndes, con una solución, antes de descubrirlo solo.
 
-**Duración total:** 100 h.
+**Duración total:** 113 h 43 min.
 
 **Proyecto ampliado.** Detecta y comunica a tiempo cada excepción: torre de control del corredor, protocolo de excepciones con mensajes aprobados por cliente y tablero OTIF.
 
@@ -91,7 +91,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** más pedidos preparados por hora en un almacén cuyo inventario cuadra con el del cliente.
 
-**Duración total:** 96 h.
+**Duración total:** 109 h 43 min.
 
 **Proyecto ampliado.** Hace el CEDI productivo y exacto: slotting por rotación, estándares de picking medidos por operario y conteo cíclico por criticidad.
 
@@ -110,7 +110,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** menos kilómetros vacíos, transportadores medidos y camiones que no se varan en ruta.
 
-**Duración total:** 100 h.
+**Duración total:** 113 h 43 min.
 
 **Proyecto ampliado.** Hace la flota rentable y disponible: rutas consolidadas con retornos cargados, tablero de costo por kilómetro y transportadores, y alertas predictivas de falla.
 
@@ -129,7 +129,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** más entregas efectivas al primer intento y devoluciones que no se pierden.
 
-**Duración total:** 64 h.
+**Duración total:** 66 h 42 min.
 
 **Proyecto ampliado.** Entrega a los tenderos de Andina sin novedades: ruteo diario con ventanas, prueba de entrega con novedades clasificadas y devoluciones ordenadas.
 
@@ -148,7 +148,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** nacionalizaciones más rápidas con expedientes completos, bajo un estatus OEA que las respalda.
 
-**Duración total:** 72 h.
+**Duración total:** 84 h 49 min.
 
 **Proyecto ampliado.** Hace la aduana ágil y cumplida: matriz OEA con evidencia, clasificación arancelaria asistida con fundamento y expedientes completos para la firma del declarante.
 
@@ -167,7 +167,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** Cordillera exporta con una cotización clara, un embarque visible y riesgos bien repartidos.
 
-**Duración total:** 64 h.
+**Duración total:** 66 h 42 min.
 
 **Proyecto ampliado.** Coordina puerta a puerta las exportaciones de Cordillera: cotizador marítimo y aéreo, seguimiento de embarques con documentos al día y guía de Incoterms por destino.
 
@@ -186,7 +186,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** una zona franca sin diferencias ante la autoridad y con un servicio nuevo para clientes farmacéuticos.
 
-**Duración total:** 64 h.
+**Duración total:** 76 h 49 min.
 
 **Proyecto ampliado.** Opera la zona franca con inventario conciliado y lanza servicios nuevos: proceso de ingreso y salida con controles, conciliación con los registros ante la autoridad y acondicionamiento para Vitalia.
 
@@ -205,7 +205,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** clientes nuevos ganados con propuestas sólidas y cuentas actuales que crecen con margen.
 
-**Duración total:** 68 h.
+**Duración total:** 70 h 42 min.
 
 **Proyecto ampliado.** Hace crecer las cuentas rentables y gana clientes nuevos: soluciones logísticas y licitaciones, pricing con costo real y plan de cuenta de Cordillera.
 
@@ -224,7 +224,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** certificaciones al día, conductores más seguros y medicamentos que viajan siempre en temperatura.
 
-**Duración total:** 92 h.
+**Duración total:** 105 h 43 min.
 
 **Proyecto ampliado.** Mantiene la operación segura, certificada y con cadena de frío: matriz ISO 9001 y BASC, plan de seguridad vial por conductor y protocolo de medicamentos de Vitalia con registros de temperatura.
 
@@ -242,7 +242,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** el cambio acompañado y la formación al alcance del celular, pensada para una fuerza laboral de alta rotación.
 
-**Duración total:** 52 h.
+**Duración total:** 61 h 35 min.
 
 **Proyecto ampliado.** Prepara a operarios y conductores en una operación con rotación alta: plan de cambio para CEDI y flota y matriz de competencias con formación móvil.
 
@@ -263,7 +263,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** los pedidos entran solos desde los clientes, y la IA consulta el estado de la carga sin poder modificarlo.
 
-**Duración total:** 108 h.
+**Duración total:** 121 h 43 min.
 
 **Proyecto ampliado.** Conecta clientes y sistemas de forma segura: evaluación de riesgos sobre datos de carga, integración EDI y API con Cordillera y Andina, y servidor MCP de solo lectura con datos separados por cliente.
 
@@ -281,7 +281,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** almacén, transporte, aduana y entrega medidos en un mismo modelo, que alimenta a la torre de control.
 
-**Duración total:** 84 h.
+**Duración total:** 97 h 43 min.
 
 **Proyecto ampliado.** Construye el tablero OTIF por cliente y une en un solo modelo los datos de almacén, transporte, aduana y facturación con esas definiciones.
 
@@ -301,7 +301,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** un inventario en el que el cliente confía y un picking que se mide cada día.
 
-**Duración total:** 56 h.
+**Duración total:** 66 h 29 min.
 
 **Proyecto ampliado.** Mantiene el inventario exacto con conteo cíclico y mide la productividad de picking de su equipo.
 
@@ -318,7 +318,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** menos errores de preparación porque cada operario sabe qué exige cada cliente en el momento en que lo necesita.
 
-**Duración total:** 28 h.
+**Duración total:** 37 h 35 min.
 
 **Proyecto ampliado.** Trabaja con los requisitos de cada cliente a la mano gracias al asistente de bodega en el celular.
 
@@ -336,7 +336,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** camiones más llenos en rutas mejor planeadas, con cada transportador evaluado.
 
-**Duración total:** 60 h.
+**Duración total:** 62 h 42 min.
 
 **Proyecto ampliado.** Consolida rutas con retornos cargados y mide el desempeño de vehículos y transportadores.
 
@@ -354,7 +354,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** viajes sin papeles perdidos y un conductor que conoce y mejora su propio desempeño vial.
 
-**Duración total:** 40 h.
+**Duración total:** 49 h 35 min.
 
 **Proyecto ampliado.** Viaja con los documentos en el celular, reporta novedades con evidencia y conduce según su plan de seguridad vial.
 
@@ -372,7 +372,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** cada entrega con su prueba y cada devolución con destino claro.
 
-**Duración total:** 36 h.
+**Duración total:** 45 h 35 min.
 
 **Proyecto ampliado.** Prueba cada entrega con foto y firma, clasifica las novedades y ordena las devoluciones.
 
@@ -390,7 +390,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** ninguna alerta sin dueño y ningún cliente sin respuesta.
 
-**Duración total:** 64 h.
+**Duración total:** 74 h 29 min.
 
 **Proyecto ampliado.** Atiende las alertas de la torre de control y mantiene informado a cada cliente con los mensajes aprobados.
 
@@ -409,7 +409,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** expedientes que llegan completos a la firma del declarante y exportaciones que aprovechan cada tratado.
 
-**Duración total:** 60 h.
+**Duración total:** 69 h 35 min.
 
 **Proyecto ampliado.** Clasifica con fundamento, arma expedientes completos para la firma del declarante y encuentra beneficios arancelarios para los exportadores.
 
@@ -427,7 +427,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** cotizaciones rápidas y precisas, y embarques cuyo estado nadie tiene que preguntar.
 
-**Duración total:** 56 h.
+**Duración total:** 58 h 42 min.
 
 **Proyecto ampliado.** Cotiza carga internacional con un modelo completo y sigue cada embarque con los documentos al día.
 
@@ -445,7 +445,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** consultas resueltas al instante y tiempo del KAM dedicado a hacer crecer la cuenta.
 
-**Duración total:** 48 h.
+**Duración total:** 49 h 48 min.
 
 **Proyecto ampliado.** Atiende al instante las consultas de pedidos con el asistente y hace crecer las cuentas clave con planes de cuenta.
 
@@ -463,7 +463,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** cada servicio prestado se factura completo y cuadra con lo que el cliente registró.
 
-**Duración total:** 56 h.
+**Duración total:** 58 h 42 min.
 
 **Proyecto ampliado.** Lleva del costo a la factura sin diferencias: costeo por actividades y facturación conciliada contra la operación.
 
@@ -481,7 +481,7 @@ Cada ruta es un macroproyecto del Programa Corredor Pacífico: sus fases se cons
 
 **Entregable integral:** menos incidentes viales porque se atienden a tiempo tanto la conducción como el estado del vehículo.
 
-**Duración total:** 48 h.
+**Duración total:** 53 h 02 min.
 
 **Proyecto ampliado.** Basa la seguridad vial en datos: puntaje de riesgo por conductor desde la telemetría y alertas predictivas de fallas que pueden causar accidentes.
 
